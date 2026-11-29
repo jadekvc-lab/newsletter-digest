@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>뉴스레터 다이제스트 — 2026-11-30 (Mon)</title>
+    <style>
+        :root {
+            --bg: #fafaf9;
+            --card: #ffffff;
+            --text: #1c1917;
+            --muted: #78716c;
+            --accent: #0c4a6e;
+            --border: #e7e5e4;
+            --trend-bg: #fef3c7;
+            --trend-border: #f59e0b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        header .date {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        header .count {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+        }
+
+        .trend-box {
+            background: var(--trend-bg);
+            border-left: 4px solid var(--trend-border);
+            border-radius: 0 8px 8px 0;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .trend-box h2 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .trend-content {
+            font-size: 0.92rem;
+            line-height: 1.8;
+        }
+
+        .trend-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.88rem;
+        }
+
+        .trend-content th, .trend-content td {
+            border: 1px solid var(--border);
+            padding: 0.5rem 0.75rem;
+            text-align: left;
+        }
+
+        .trend-content th {
+            background: #f5f5f4;
+            font-weight: 600;
+        }
+
+        .newsletter-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            transition: box-shadow 0.2s;
+        }
+
+        .newsletter-card:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+
+        .source-badge {
+            background: var(--accent);
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+
+        .card-date {
+            color: var(--muted);
+            font-size: 0.8rem;
+        }
+
+        .card-subject {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .card-subject a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .card-subject a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .card-summary {
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        .toggle-original {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.4rem 0.8rem;
+            font-size: 0.82rem;
+            color: var(--accent);
+            background: none;
+            border: 1px solid var(--accent);
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .toggle-original:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        .original-frame {
+            display: none;
+            margin-top: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .original-frame.open {
+            display: block;
+        }
+
+        .original-frame iframe {
+            width: 100%;
+            border: none;
+            min-height: 600px;
+        }
+
+        footer {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.8rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>바이오/헬스케어 뉴스레터 다이제스트</h1>
+        <div class="date">2026-11-30 (Mon)</div>
+        <div class="count">2개 뉴스레터 요약</div>
+    </header>
+
+    
+    <section class="trend-box">
+        <h2>오늘의 트렌드</h2>
+        <div class="trend-content"><h2>1. 오늘의 핵심 트렌드</h2>
+<p><strong>① 헬스케어 AI 규제 불확실성 심화</strong>
+LLM 안전성 평가 체계의 공백이 실증적으로 드러나면서, 독립 감사 기관 필요성이 업계 화두로 부상했다. 트럼프 행정부의 소극적 규제 태도와 맞물려 단기 규제 리스크는 낮지만, 장기적 신뢰 기반 구축에 불확실성이 지속된다. <strong>투자 시사점:</strong> 규제 선제 대응 역량(임상 근거, 감사 가능성)을 갖춘 AI 의료기기 스타트업이 차별화 포인트를 가질 것.</p>
+<p><strong>② GLP-1 대안으로서 영양·대사 치료 모델 부상</strong>
+Virta Health의 임상 데이터가 GLP-1 없이도 심혈관·신장 위험을 대폭 감소시킬 수 있음을 보여주며, 고용주 보험 축소 흐름과 맞물려 비약물적 대사 치료의 시장성이 가시화되고 있다. <strong>투자 시사점:</strong> 디지털 치료제(DTx)·영양 중재 플랫폼이 GLP-1 보완재로 포지셔닝 가능하며, 고용주 직접 계약(B2B2C) 모델 중심의 접근이 유효.</p>
+<p><strong>③ 헬스시스템 재편과 AI 보조 도구 수요 고착화</strong>
+42개 대형 시스템의 통합 가속화와 재무 압박(파산 17건)이 동시에 진행되며, AI는 의사 대체가 아닌 운영 효율화 도구로 현장에 정착 중이다. <strong>투자 시사점:</strong> 단기 ROI를 증명할 수 있는 임상 워크플로우 자동화·수익주기관리(RCM) 솔루션에 헬스시스템 구매력이 집중될 전망.</p>
+<hr />
+<h2>2. 주목할 딜/회사</h2>
+<table>
+<thead>
+<tr>
+<th>회사</th>
+<th>금액</th>
+<th>단계</th>
+<th>주목 이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dandelion Health</strong></td>
+<td>$18M</td>
+<td>Series A</td>
+<td>생명과학사 대상 AI 플랫폼, 제약사 R&amp;D 수요 직접 연결</td>
+</tr>
+<tr>
+<td><strong>Apricity</strong></td>
+<td>$16.1M</td>
+<td>Series A</td>
+<td>로봇 초음파 보조, 비침습 진단 자동화 트렌드 부합</td>
+</tr>
+<tr>
+<td><strong>Tagomics</strong></td>
+<td>£10M</td>
+<td>Seed Ext.</td>
+<td>혈액 기반 다중 바이오마커(약물 독성+암 진단), 멀티플 활용처</td>
+</tr>
+<tr>
+<td><strong>Scrub Capital</strong></td>
+<td>$11.4M</td>
+<td>첫 펀드</td>
+<td>LP 다수가 임상의—딜소싱·임상 검증 네트워크 강점 보유</td>
+</tr>
+</tbody>
+</table></div>
+    </section>
+    
+
+    
+    <article class="newsletter-card">
+        <div class="card-header">
+            <span class="source-badge">Christina Farr</span>
+            <span class="card-date">17:30</span>
+        </div>
+        <div class="card-subject"><a href="https://www.secondopinion.media/r/716aee3e?m=6f4c2a10-d450-4a91-8f63-8170870c3964" target="_blank">A look at who audits the LLM auditors</a></div>
+        <div class="card-summary"><h2>Christina Farr 뉴스레터 핵심 요약 (2026-11-29)</h2>
+<ul>
+<li>
+<p><strong>[규제 동향]</strong> Fault Line AI(전 Limbic.ai 출신 창업팀)가 Oxford大·AI Security Institute와 협력해 정신건강 LLM 안전성 평가 프레임워크를 발표. 기존 HealthBench 등 7개 벤치마크가 22개 위험 영역을 충분히 커버하지 못함을 실증했으며, FDA에 독립 제3자 평가 기관 인증 체계 도입을 촉구하는 의견서를 제출함.</p>
+</li>
+<li>
+<p><strong>[규제 동향]</strong> 트럼프 행정부 하 HHS는 헬스케어 AI 제3자 평가 기관 도입에 소극적 태도로 선회. CHAI 등 준규제 기관 역할을 견제하고 있어 genAI 의료기기 규제 체계 불확실성 지속.</p>
+</li>
+<li>
+<p><strong>[기술 트렌드]</strong> UCSF 등 주요 의료기관에서 AI의 방사선과 의사 대체 예측과 달리 실제 수요는 급증. AI가 임상 의사 역할을 대체하기보다 보조 도구로 정착 중이라는 현장 시각이 강화되고 있음.</p>
+</li>
+<li>
+<p><strong>[펀딩/딜]</strong> 주요 딜: Apricity(로봇 초음파 보조, $16.1M Series A, JumpStart Ventures 리드), Dandelion Health(생명과학용 AI 플랫폼, $18M Series A), Tagomics(혈액기반 약물 장기 손상 모니터링·암 진단, £10M 시드 익스텐션), Scrub Capital 첫 펀드 $11.4M 클로징(LP의 다수가 임상의).</p>
+</li>
+<li>
+<p><strong>[임상 결과]</strong> Virta Health, 영양 중심 대사 치료 프로그램이 GLP-1 없이도 심장마비·뇌졸중·사망 위험 56% 감소, 만성 신장질환 신규 진단 36% 감소 등 유의미한 결과 발표. GLP-1 비용 부담으로 보험 적용을 축소하는 고용주 증가 추세 속 영양요법+자가부담 GLP-1 병행 모델이 차세대 대안으로 부상.</p>
+</li>
+</ul></div>
+
+        
+        <button class="toggle-original" onclick="toggleOriginal(this)">원문 보기</button>
+        <div class="original-frame">
+            <iframe srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&#34;en-gb&#34; dir=&#34;ltr&#34;&gt;
+    &lt;head&gt;
+        &lt;meta name=&#34;viewport&#34; content=&#34;width=device-width&#34;&gt;
+        &lt;meta http-equiv=&#34;Content-Type&#34; content=&#34;text/html; charset=UTF-8&#34;&gt;
+        &lt;!--[if mso]&gt;&lt;xml&gt;&lt;o:OfficeDocumentSettings&gt;&lt;o:PixelsPerInch&gt;96&lt;/o:PixelsPerInch&gt;&lt;o:AllowPNG/&gt;&lt;/o:OfficeDocumentSettings&gt;&lt;/xml&gt;&lt;![endif]--&gt;
+        &lt;title&gt;A look at who audits the LLM auditors&lt;/title&gt;
+        &lt;style&gt;
+@media only screen and (max-width: 620px) {
+  table.body {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  table.body .content {
+    padding: 0 !important;
+  }
+
+  table.body .container {
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  table.body .main {
+    border-spacing: 10px 0 !important;
+    border-left-width: 0 !important;
+    border-radius: 0 !important;
+    border-right-width: 0 !important;
+  }
+
+  table.body .img-responsive {
+    height: auto !important;
+    max-width: 100% !important;
+    width: auto !important;
+  }
+}
+@media all {
+  .ExternalClass {
+    width: 100%;
+  }
+
+  .ExternalClass,
+.ExternalClass p,
+.ExternalClass span,
+.ExternalClass font,
+.ExternalClass td,
+.ExternalClass div {
+    line-height: 100%;
+  }
+
+  .apple-link a {
+    color: inherit !important;
+    font-family: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+    text-decoration: none !important;
+  }
+
+  #MessageViewBody a {
+    color: inherit;
+    text-decoration: none;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+  }
+}
+@media only screen and (max-width: 620px) {
+  table[class=body] h1 {
+    font-size: 28px !important;
+    margin-bottom: 10px !important;
+  }
+
+  table[class=body] p,
+table[class=body] ul,
+table[class=body] ol,
+table[class=body] td,
+table[class=body] span,
+table[class=body] a {
+    font-size: 16px !important;
+  }
+
+  table[class=body] .wrapper,
+table[class=body] .article {
+    padding: 10px !important;
+  }
+
+  table[class=body] .content {
+    padding: 0 !important;
+  }
+
+  table[class=body] .container {
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  table[class=body] .main {
+    border-left-width: 0 !important;
+    border-radius: 0 !important;
+    border-right-width: 0 !important;
+  }
+
+  table[class=body] .btn table {
+    width: 100% !important;
+  }
+
+  table[class=body] .btn a {
+    width: 100% !important;
+  }
+
+  table[class=body] .img-responsive {
+    height: auto !important;
+    max-width: 100% !important;
+    width: auto !important;
+  }
+
+  table[class=body] p[class=small],
+table[class=body] a[class=small] {
+    font-size: 11px !important;
+  }
+}
+@media only screen and (max-width: 620px) {
+  table.body .kg-bookmark-card {
+    width: 90vw;
+  }
+
+  table.body .kg-bookmark-thumbnail {
+    display: none !important;
+  }
+
+  table.body .kg-bookmark-metadata span {
+    font-size: 13px !important;
+  }
+
+  table.body .kg-embed-card {
+    max-width: 90vw !important;
+  }
+
+  table.body .kg-cta-card {
+    padding: 0 20px;
+  }
+
+  table.body .kg-cta-card.kg-cta-bg-none {
+    padding: 0;
+  }
+
+  table.body .kg-cta-sponsor-label {
+    padding: 10px 0;
+  }
+
+  table.body table.kg-cta-content-wrapper:not(.kg-cta-bg-none.kg-cta-no-dividers table.kg-cta-content-wrapper) {
+    padding: 20px 0;
+  }
+
+  table.body .kg-cta-immersive.kg-cta-has-img:not(.kg-cta-bg-none):not(.kg-cta-no-label) table.kg-cta-content-wrapper {
+    padding-top: 0;
+  }
+
+  table.body .kg-cta-minimal .kg-cta-image-container {
+    padding-right: 20px;
+  }
+
+  table.body .kg-cta-immersive .kg-cta-image-container {
+    padding-bottom: 20px;
+  }
+
+  table.body .kg-cta-immersive.kg-cta-no-text .kg-cta-image-container {
+    padding-bottom: 0;
+  }
+
+  table.body .kg-cta-button-container {
+    padding-top: 16px;
+  }
+
+  table.body .kg-cta-minimal .kg-cta-image-container {
+    display: inline-block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    padding-bottom: 16px !important;
+    padding-right: 0 !important;
+  }
+
+  table.body .kg-cta-minimal .kg-cta-content-inner {
+    display: inline-block !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  table.body .kg-cta-minimal img.kg-cta-image {
+    width: 52px !important;
+    height: 52px !important;
+  }
+}
+@media all {
+  .ExternalClass {
+    width: 100%;
+  }
+
+  .ExternalClass,
+.ExternalClass p,
+.ExternalClass span,
+.ExternalClass font,
+.ExternalClass td,
+.ExternalClass div {
+    line-height: 100%;
+  }
+
+  .recipient-link a {
+    color: inherit !important;
+    font-family: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+    text-decoration: none !important;
+  }
+
+  #MessageViewBody a {
+    color: inherit;
+    text-decoration: none;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+  }
+}
+@media only screen and (max-width: 620px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  .mobile-only {
+    display: initial !important;
+  }
+
+  .hide-desktop {
+    display: initial !important;
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+
+  table.body p,
+table.body ul,
+table.body ol,
+table.body td {
+    font-size: 16px;
+  }
+
+  table.header .post-excerpt {
+    font-size: 16px !important;
+  }
+
+  table.body .kg-callout-card {
+    padding: 16px 24px !important;
+  }
+
+  table.body .kg-callout-text {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+  }
+
+  table.body pre {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+  }
+
+  table.body .main,
+table.header .header-main {
+    border-spacing: 10px 0 !important;
+    border-left-width: 0 !important;
+    border-radius: 0 !important;
+    border-right-width: 0 !important;
+  }
+
+  table.header .site-icon {
+    padding-top: 0 !important;
+  }
+
+  table.header .site-info {
+    padding-top: 24px !important;
+  }
+
+  table.header .post-title-link {
+    margin-top: 24px !important;
+  }
+
+  table.header .post-meta-wrapper {
+    padding-bottom: 24px !important;
+  }
+
+  table.header .site-icon img {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  table.header .site-url a {
+    font-size: 13px !important;
+    padding-bottom: 16px !important;
+  }
+
+  table.header .post-meta,
+table.header .post-meta-date {
+    white-space: normal !important;
+    font-size: 13px !important;
+    line-height: 1.2;
+  }
+
+  table.header .post-meta,
+table.header .view-online {
+    width: 100% !important;
+  }
+
+  table.header .post-meta-left,
+table.header .post-meta-left.view-online {
+    width: 100% !important;
+    text-align: left !important;
+  }
+
+  table.header .post-meta.view-online-mobile {
+    display: table-row !important;
+  }
+
+  table.header .post-meta-left.view-online-mobile,
+table.header .post-meta-left.view-online-mobile .view-online {
+    text-align: left !important;
+  }
+
+  table.header .post-meta.view-online.desktop {
+    display: none !important;
+  }
+
+  table.header .view-online {
+    text-decoration: underline;
+  }
+
+  table.body .footer p,
+table.body .footer p span {
+    font-size: 13px !important;
+  }
+
+  table.header .view-online-link,
+table.body .footer,
+table.body .footer a {
+    font-size: 13px !important;
+  }
+
+  table.header .post-title a {
+    font-size: 26px !important;
+    line-height: 1.1 !important;
+  }
+
+  table.feedback-buttons {
+    display: table !important;
+    width: 100% !important;
+    max-width: 390px;
+  }
+
+  table.feedback-buttons img {
+    display: inherit !important;
+  }
+
+  table.body .feedback-button-text {
+    display: none!important;
+  }
+
+  table.body .latest-posts-header {
+    font-size: 12px !important;
+  }
+
+  table.body .latest-post-title {
+    padding-right: 8px !important;
+  }
+
+  table.body .latest-post h4,
+table.body .latest-post h4 span {
+    padding: 4px 0 6px !important;
+    font-size: 15px !important;
+  }
+
+  table.body .latest-post-excerpt,
+table.body .latest-post-excerpt a,
+table.body .latest-post-excerpt span {
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+  }
+
+  table.body .subscription-box h3 {
+    font-size: 14px !important;
+  }
+
+  table.body .subscription-box p,
+table.body .subscription-box p span {
+    font-size: 13px !important;
+  }
+
+  table.body .subscription-details,
+table.body .manage-subscription {
+    display: inline-block;
+    width: 100%;
+    text-align: left !important;
+    font-size: 13px !important;
+  }
+
+  table.body .subscription-details {
+    padding-bottom: 12px;
+  }
+
+  table.body h1 {
+    font-size: 32px !important;
+    line-height: 1.3 !important;
+  }
+
+  table.body h2,
+table.body h2 span {
+    font-size: 26px !important;
+    line-height: 1.22 !important;
+  }
+
+  table.body h3 {
+    font-size: 21px !important;
+    line-height: 1.25 !important;
+  }
+
+  table.body h4 {
+    font-size: 19px !important;
+    line-height: 1.3 !important;
+  }
+
+  table.body h5 {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+  }
+
+  table.body h6 {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+  }
+
+  table.body blockquote {
+    font-size: 16px !important;
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+
+  table.body blockquote p {
+    margin-right: 15px !important;
+    margin-left: 15px !important;
+  }
+
+  table.body blockquote.kg-blockquote-alt {
+    border-left: 0 none !important;
+    margin: 0 !important;
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+  }
+
+  table.body blockquote.kg-blockquote-alt p {
+    margin-right: 20px !important;
+    margin-left: 20px !important;
+  }
+
+  table.body hr {
+    margin: 2em 0 !important;
+  }
+
+  .feature-image-caption {
+    font-size: 13px!important;
+  }
+
+  .kg-card-figcaption {
+    font-size: 13px!important;
+  }
+
+  .kg-card-figcaption p,
+.kg-card-figcaption p span {
+    font-size: 13px!important;
+  }
+}
+&lt;/style&gt;
+        &lt;!--[if mso]&gt;
+        &lt;style type=&#34;text/css&#34;&gt;
+            ul, ol { margin-left: 1.5em !important; } 
+        &lt;/style&gt;
+        &lt;![endif]--&gt;
+    &lt;/head&gt;
+    &lt;body data-testid=&#34;email-preview-body&#34; style=&#34;background-color: #fff; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; font-size: 18px; line-height: 0; margin: 0; padding: 0; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #15212A; direction: ltr;&#34;&gt;&lt;img width=&#34;1&#34; height=&#34;1&#34; alt=&#34;&#34; src=&#34;https://email.ghost.secondopinion.media/o/eJx0jkFuwyAQAF8TbrZ2gQX2wGOAXRJqx1SNm_dX8qWnHEeakUZy98WxM5oxMnF0gcDos4x9GZJDhRYQE3VHCQAAEwJZZx5ZVHu0GIi4o2chSZSSV6tcIbRkxsd6xeqkkbIPHTtJbFoDcfW2Fes58c3D_TFf5_rSNg-Z3-MY81ifKqOYn_xVRG8etrKVub6bOfNlL9e2OXP93bd_2Od9QUtsXTDvbP8CAAD__0IoRjQ&#34;&gt;
+        &lt;span class=&#34;preheader&#34; style=&#34;color: transparent; display: none; height: 0; max-height: 0; max-width: 0; opacity: 0; overflow: hidden; mso-hide: all; visibility: hidden; width: 0;&#34;&gt;This team helped build a mental health AI company. Now they are making tools to audit other health chatbots.&lt;/span&gt;
+        &lt;!-- SPACING TO AVOID BODY TEXT BEING DUPLICATED IN PREVIEW TEXT --&gt;
+        &lt;div class=&#34;preheader-spacing&#34; style=&#34;display:none; max-height:0; overflow:hidden; mso-hide: all;&#34; aria-hidden=&#34;true&#34; role=&#34;presentation&#34;&gt;
+            &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#x2007;&amp;#x34f; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad; &amp;#xad;  &amp;#xa0;
+        &lt;/div&gt;
+
+        &lt;!-- HEADER WITH FULL-WIDTH BACKGROUND --&gt;
+            &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;header&#34; width=&#34;100%&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; line-height: 1.4; background-color: #F7F9FC; width: 100%; border-spacing: 0; border-collapse: collapse;&#34; bgcolor=&#34;#F7F9FC&#34;&gt;
+                &lt;!-- Outlook doesn&#39;t respect max-width so we need an extra centered table --&gt;
+                &lt;!--[if mso]&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;
+                        &lt;center&gt;
+                            &lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;600&#34;&gt;
+                &lt;![endif]--&gt;
+                &lt;tr&gt;
+                    &lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;&amp;#xa0;&lt;/td&gt;
+                    &lt;td class=&#34;container&#34; align=&#34;center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;
+                        &lt;div class=&#34;content&#34; style=&#34;box-sizing: border-box; display: block; margin: 0 auto; max-width: 600px;&#34;&gt;
+                        &lt;!-- Header content constrained to 600px --&gt;
+                        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;header-main&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-spacing: 20px 0; width: 100%; max-width: 600px; background: #ffffff; background-color: #F7F9FC;&#34; width=&#34;100%&#34; bgcolor=&#34;#F7F9FC&#34;&gt;
+                            &lt;tr&gt;
+                                &lt;td class=&#34;header-content&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 0; margin: 0 auto;&#34; valign=&#34;top&#34;&gt;
+                                    &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34;&gt;
+                                            &lt;tr class=&#34;header-image-row&#34;&gt;
+                                                &lt;td class=&#34;header-image&#34; width=&#34;100%&#34; align=&#34;center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding-top: 24px; padding-bottom: 16px;&#34; valign=&#34;top&#34;&gt;
+                                                    &lt;a href=&#34;https://www.secondopinion.media/r/cb7d038d?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;color: #F2513B; text-decoration: none; overflow-wrap: anywhere;&#34; target=&#34;_blank&#34;&gt;
+                                                        &lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w1200/2026/07/roundup-header-2400-transparent-2.png&#34; width=&#34;600&#34; style=&#34;border: none; -ms-interpolation-mode: bicubic; max-width: 100%; border-radius: 6px;&#34;&gt;
+                                                    &lt;/a&gt;
+                                                &lt;/td&gt;
+                                            &lt;/tr&gt;
+
+
+                                            &lt;tr&gt;
+                                                &lt;td class=&#34;post-title post-title-with-excerpt&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; text-align: center; background-color: #F7F9FC; color: #000000; padding-bottom: 8px;&#34; valign=&#34;top&#34; align=&#34;center&#34; bgcolor=&#34;#F7F9FC&#34;&gt;
+                                                    &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                        &lt;tr&gt;
+                                                            &lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; font-size: 36px; line-height: 1.1; font-weight: 700; text-align: center; background-color: #F7F9FC; color: #000000;&#34; valign=&#34;top&#34; align=&#34;center&#34; bgcolor=&#34;#F7F9FC&#34;&gt;
+                                                                &lt;h1 class=&#34;post-title-heading&#34; style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; text-rendering: optimizeLegibility; margin: 0; font-size: 36px; line-height: 1.1; font-weight: 700;&#34;&gt;
+                                                                    &lt;a href=&#34;https://www.secondopinion.media/r/716aee3e?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; class=&#34;post-title-link&#34; style=&#34;text-decoration: none; display: block; margin-top: 32px; text-align: center; line-height: 1.1; overflow-wrap: anywhere; color: #000000;&#34; target=&#34;_blank&#34;&gt;A look at who audits the LLM auditors&lt;/a&gt;
+                                                                &lt;/h1&gt;
+                                                            &lt;/td&gt;
+                                                        &lt;/tr&gt;
+                                                    &lt;/table&gt;
+                                                &lt;/td&gt;
+                                            &lt;/tr&gt;
+                                            &lt;tr&gt;
+                                                &lt;td width=&#34;100%&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; width: 100%;&#34; align=&#34;center&#34; valign=&#34;top&#34;&gt;
+                                                    &lt;table class=&#34;post-meta-wrapper&#34; role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; padding-bottom: 32px;&#34;&gt;
+                                                        &lt;tr&gt;
+                                                            &lt;td height=&#34;20&#34; class=&#34;post-meta post-meta-center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; color: #15212a; color: rgba(0, 0, 0, 0.6); font-size: 13px; font-weight: 400; text-align: center; padding: 0;&#34; valign=&#34;top&#34; align=&#34;center&#34;&gt;
+                                                                By Christina Farr &amp;amp; Ruth Reader &amp;#x2022; &lt;span class=&#34;post-meta-date&#34; style=&#34;white-space: nowrap;&#34;&gt;29 Nov 2026 &lt;/span&gt;
+                                                            &lt;/td&gt;
+                                                            &lt;td class=&#34;post-meta post-meta-center view-online desktop&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; color: rgba(0, 0, 0, 0.6); font-size: 13px; font-weight: 400; text-align: center; display: none;&#34; valign=&#34;top&#34; align=&#34;center&#34;&gt;
+                                                                &lt;a href=&#34;https://www.secondopinion.media/r/533f26b9?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; class=&#34;view-online-link&#34; style=&#34;word-wrap: none; white-space: nowrap; color: #15212a; color: rgba(0, 0, 0, 0.6); overflow-wrap: anywhere; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;View in browser&lt;/a&gt;
+                                                            &lt;/td&gt;
+                                                        &lt;/tr&gt;
+                                                        &lt;tr class=&#34;post-meta post-meta-center view-online-mobile&#34; style=&#34;color: #15212a; color: rgba(0, 0, 0, 0.6); font-size: 13px; font-weight: 400; text-align: center;&#34; align=&#34;center&#34;&gt;
+                                                            &lt;td height=&#34;20&#34; class=&#34;view-online&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; color: #15212a; color: rgba(0, 0, 0, 0.6); font-size: 13px; font-weight: 400; text-align: center; text-decoration: underline;&#34; valign=&#34;top&#34; align=&#34;center&#34;&gt;
+                                                                &lt;a href=&#34;https://www.secondopinion.media/r/3c3804db?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; class=&#34;view-online-link&#34; style=&#34;word-wrap: none; white-space: nowrap; color: #15212a; color: rgba(0, 0, 0, 0.6); overflow-wrap: anywhere; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;View in browser&lt;/a&gt;
+                                                            &lt;/td&gt;
+                                                        &lt;/tr&gt;
+                                                    &lt;/table&gt;
+                                                &lt;/td&gt;
+                                            &lt;/tr&gt;
+
+                                            &lt;tr class=&#34;feature-image-row&#34;&gt;
+                                                &lt;td class=&#34;feature-image&#34; align=&#34;center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding-bottom: 30px; width: 100%; text-align: center;&#34; width=&#34;100%&#34; valign=&#34;top&#34;&gt;&lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w1200/2026/11/Auditors-in-a-Critical-Chain.png&#34; width=&#34;600&#34; style=&#34;border: none; -ms-interpolation-mode: bicubic; max-width: 100%; border-radius: 6px;&#34;&gt;&lt;/td&gt;
+                                            &lt;/tr&gt;
+
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;/div&gt;
+                    &lt;/td&gt;
+                    &lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;&amp;#xa0;&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;!--[if mso]&gt;
+                            &lt;/table&gt;
+                        &lt;/center&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;![endif]--&gt;
+            &lt;/table&gt;
+
+        &lt;!-- MAIN CONTENT AREA --&gt;
+        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;body&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; line-height: 1.4; background-color: #F7F9FC;&#34; bgcolor=&#34;#F7F9FC&#34;&gt;
+            &lt;!-- Outlook doesn&#39;t respect max-width so we need an extra centered table --&gt;
+            &lt;!--[if mso]&gt;
+            &lt;tr&gt;
+                &lt;td&gt;
+                    &lt;center&gt;
+                        &lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;600&#34;&gt;
+            &lt;![endif]--&gt;
+            &lt;tr&gt;
+                &lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;&amp;#xa0;&lt;/td&gt;
+                &lt;td class=&#34;container&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; display: block; max-width: 600px; margin: 0 auto;&#34; valign=&#34;top&#34;&gt;
+                    &lt;div class=&#34;content&#34; style=&#34;box-sizing: border-box; display: block; margin: 0 auto; max-width: 600px;&#34;&gt;
+                        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;main&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-spacing: 20px 0; width: 100%; max-width: 600px; background: #ffffff; background-color: #F7F9FC;&#34; bgcolor=&#34;#F7F9FC&#34;&gt;                            &lt;tr&gt;
+                                &lt;td class=&#34;wrapper&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; box-sizing: border-box;&#34; valign=&#34;top&#34;&gt;
+                                    &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;100%&#34; data-testid=&#34;email-preview-content&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34;&gt;
+                                        &lt;tr class=&#34;post-content-row&#34;&gt;
+                                            &lt;td class=&#34;post-content-sans-serif&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; font-size: 17px; line-height: 1.5; color: #15212A; padding-bottom: 20px; border-bottom: 1px solid #e0e7eb; padding-top: 32px; max-width: 600px;&#34; valign=&#34;top&#34;&gt;
+                                                &lt;!-- POST CONTENT START --&gt;
+                                                
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 0;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td valign=&#34;middle&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; color: #15212A; vertical-align: middle; padding: 0;&#34;&gt;&lt;p style=&#34;line-height: 1.6; margin: 0 0 4px; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #15212A;&#34;&gt;The lead&lt;/p&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; font: 400 30px/1.2 Georgia,serif; letter-spacing: -.4px; color: #24232A; margin: 0;&#34;&gt;Ruth&amp;#x2019;s take&lt;/h2&gt;&lt;/td&gt;&lt;td width=&#34;82&#34; align=&#34;right&#34; valign=&#34;middle&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; color: #15212A; width: 82px; text-align: right; vertical-align: middle; padding: 0 0 0 14px;&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/277435e9?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/2026/07/Sg588XhW_400x400--1-.jpg&#34; width=&#34;58&#34; height=&#34;58&#34; alt=&#34;Ruth Reader&#34; style=&#34;-ms-interpolation-mode: bicubic; max-width: 100%; display: block; width: 58px; height: 58px; border-radius: 50%; border: 0; object-fit: cover; margin: 0 0 0 auto;&#34;&gt;&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Former leaders from &lt;a href=&#34;https://www.secondopinion.media/r/98fd8609?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Limbic.ai&lt;/u&gt;&lt;/a&gt;, a mental health AI company, say there are major gaps in current frameworks for vetting health chatbots. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;After spending several years at &lt;a href=&#34;https://www.secondopinion.media/r/0f120916?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Limbic.ai&lt;/u&gt;&lt;/a&gt;, Max Rollwage, former AI research lead, George Prichard, former machine learning lead, and Ben Carrington, general manager of Limbic&amp;#x2019;s U.S. business, decided to put all their attention on developing tools for auditing large language models to assess whether they&amp;#x2019;re safe for mental health. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Their company, Fault Line AI, has &lt;a href=&#34;https://www.secondopinion.media/r/6863e8b0?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;put forward a framework&lt;/u&gt;&lt;/a&gt; for thinking about clinical AI safety, that includes mental health, in collaboration with the researchers from Oxford University, Max Planck UCL Centre for Computational Psychiatry and Ageing Research, and the AI Security Institute in London. Most of the researchers come from Fault Line AI and have affiliations with Sydney Medical School, Queen Mary University of London, and the Institute for Human-centered AI in Munich, Germany. One of the researchers, Matthew M Nour, is an employee of Microsoft and works on its CoPilot LLM. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Their paper suggests a methodology for comprehensively assessing the safety of clinical LLMs while accounting for mental health risks. Researchers identified 22 risk areas for LLMs which require testing, ranging from how well an LLM responds to someone in crisis to its predisposition towards sycophancy or willingness to impersonate a clinician and its handling of information and misinformation. In particular, the paper highlights the need for testing to reflect how people actually use LLMs. To understand ways LLMs can fail, researchers culled through 111 sources, including regulatory filings, incident reports, and academic studies.&lt;/p&gt;&lt;!--members-only--&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Why it matters: &lt;/strong&gt;A growing number of companies, including &lt;a href=&#34;https://www.secondopinion.media/r/d9499532?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Limbic.ai&lt;/u&gt;&lt;/a&gt; and SlingshotAI, are using AI to deliver mental health care. In addition, more people are turning to general purpose chatbots like ChatGPT and Claude to help them through mental health issues. There is also mounting concern over how general purpose chatbots may trigger mental health issues or &lt;a href=&#34;https://www.secondopinion.media/r/878e37e4?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;exacerbate delusional thinking&lt;/u&gt;&lt;/a&gt;. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;For companies and health care providers building or buying LLMs that interact with patients, the paper offers a way of thinking about evaluating safety that goes beyond current benchmarking. The framework doesn&amp;#x2019;t only consider individual LLM behaviors, like whether it will connect a patient with a clinician at the right time, but rather a collection of behaviors, including how an LLM&amp;#x2019;s personality might impact the patient.   &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;What the paper found: &lt;/strong&gt;The researchers evaluated seven existing AI safety benchmarks, including HealthBench, MedMisBench, SIM-VAIL, CSEDB, GPTHealthEval, MedSafetyBench, and RHASafety. None adequately covered all 22 risk dimensions under the researchers&amp;#x2019; criteria. HealthBench had the broadest coverage (16/22). Of course, Fault Line AI&amp;#x2019;s own FAULT-Targeted simulation covered all 22 risk dimensions by design. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Notably, in &lt;a href=&#34;https://www.secondopinion.media/r/0d90cf66?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;a companion paper&lt;/u&gt;&lt;/a&gt;, Fault Line researchers tested the ability of five mental health benchmarks to distinguish between safe and unsafe AI chatbots. The researchers created five chatbots using Grok 4.3 giving them each different safety instructions. They found that the benchmarks weren&amp;#x2019;t able to both simulate human conversations and identify unsafe AI behavior well. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Researchers then combined their taxonomy of 22 risk dimensions with an adaptive simulation, seeded with real-world conversations, to create an agentic test that was more than twice as effective as the best-performing existing benchmark at distinguishing between safer and less safe chatbots.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;What else: &lt;/strong&gt;Fault Line AI is obviously interested in auditing LLM products. But Ben Carrington, one of the company&amp;#x2019;s cofounders and an author of the paper, told me he is very interested in working on AI policy. Fault Line AI is among the many companies and individuals that submitted comments to the Food and Drug Administration on its discussion paper &lt;a href=&#34;https://www.secondopinion.media/r/e4950d57?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Considerations for the Regulation of Generative AI-Enabled Medical Devices&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;In its comments, it says the independent third parties should be responsible for pre- and post-market evaluation of genAI medical devices and calls for the benchmarks against which AI is tested to be empirically validated. The company also says that the FDA&amp;#x2019;s Center for Devices and Radiological Health should create an accreditation framework for third parties that evaluate genAI medical devices. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Under President Joe Biden, the Department of Health and Human Services seemed keen on the idea of using third party evaluators to vet AI products in healthcare. However, that position seems to have cooled under President Donald Trump. While HHS has not said explicitly how it feels about such third party evaluators, it has pushed back on entities (&lt;a href=&#34;https://www.secondopinion.media/r/4213cc5a?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;::cough:: CHAI&lt;/u&gt;&lt;/a&gt;) that have tried to assert themselves as quasi-regulators. &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;I&amp;#x2019;m curious what readers think about Fault Line AI&amp;#x2019;s framework and the idea of mandating third party evaluators for genAI medical products, knowing of course that Fault Line AI is representing its own best financial interests.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;em&gt;&amp;#x2014; Ruth&lt;/em&gt;&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;table cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; role=&#34;presentation&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34; width=&#34;100%&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;A personal note from Chrissy&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;A little news from my work at Scrub Capital. We &lt;a href=&#34;https://www.secondopinion.media/r/c5cf56ef?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;closed our first fund at &amp;#x24;11.4 million&lt;/u&gt;&lt;/a&gt;, above our &amp;#x24;10 million target. Our community has doubled to more than 1,200 clinicians, operators and investors.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;When a founder pitches us, we bring in clinicians and operators who know that part of healthcare firsthand. We&amp;#x2019;ve backed more than 20 early-stage companies so far, and members have helped founders hire senior leaders and connect with potential customers. We&amp;#x2019;ve also pooled capital for individual growth-stage deals so clinicians could invest alongside larger firms. What I&amp;#x2019;m especially proud of is that most of our investors are clinicians, and for many of them, this was their first investment in a venture fund.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;em&gt;&amp;#x2014; Chrissy&lt;/em&gt;&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;table cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; role=&#34;presentation&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34; width=&#34;100%&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;Recently on SO&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;If AI was supposed to replace radiologists, why are they so in demand?&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Many of the top thinkers in the AI space from Geoffrey Hinton to Vinod Khosla have theorized that AI will replace radiologists. But UCSF Chair of the Department of Medicine Dr. Bob Wachter &lt;a href=&#34;https://www.secondopinion.media/r/02b85093?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;told us in a recent podcast&lt;/u&gt;&lt;/a&gt; that his health system can&amp;#x2019;t hire enough radiologists. He&amp;#39;s far from the only health system leader sharing that sentiment. Ruth &lt;a href=&#34;https://www.secondopinion.media/r/7c5c2dfa?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;examines what happened to radiology&lt;/u&gt;&lt;/a&gt; over the last ten years and the disconnect between predictions and reality and what it tells us about the future of AI in health care. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;Owen Tripp on what a CFO would switch health plans for&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Included Health CEO Owen Tripp thinks a CFO might take a 6% medical cost trend if she could count on it for several years. His pitch after buying Firefly is to give large employers that predictability while they keep control of plan design. Few challenger plans have the capital to stand behind that number.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/03552d72?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Listen on Apple Podcasts&lt;/u&gt;&lt;/a&gt;  &amp;#xb7;  &lt;a href=&#34;https://www.secondopinion.media/r/0bd8bc5c?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Watch the exchange at 24:14&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;Paul Brient on when an AI upgrade is worth it&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Every time a model vendor changes the software underneath athenahealth&amp;#x2019;s EHR, Paul Brient&amp;#x2019;s team has to revalidate it. For a task like reading an incoming fax, last generation&amp;#x2019;s model already does the job. That&amp;#x2019;s the appeal of open-weight models for Brient: his team gets to decide when an upgrade is worth the work.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/f7105387?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Listen on Apple Podcasts&lt;/u&gt;&lt;/a&gt;  &amp;#xb7;  &lt;a href=&#34;https://www.secondopinion.media/r/f337203d?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;Watch the exchange at 44:29&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;em&gt;Lifers is sponsored by &lt;/em&gt;&lt;a href=&#34;https://www.secondopinion.media/r/7323d9a3?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;&lt;u&gt;Hippocratic AI&lt;/u&gt;&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, which builds voice agents for patient outreach. In &lt;/em&gt;&lt;a href=&#34;https://www.secondopinion.media/r/16268966?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;&lt;u&gt;his conversation with Christina&lt;/u&gt;&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, CEO Munjal Shah describes using those agents to call 50,000 people during a New York heat wave.&lt;/em&gt;&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;News&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;Artificial intelligence offers hope for stroke in remote areas&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Stroke is the fourth-leading cause of death in the United States, and survival rates are especially grim in rural areas, because of how long it can take to receive care. But recently, telestroke care and automated artificial intelligence analysis has helped improve transfer times for patients without access to specialist neurological care. This is how one such AI intervention &lt;a href=&#34;https://www.secondopinion.media/r/88b487c4?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;helps save lives&lt;/u&gt;&lt;/a&gt; in Alaska. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;New Medicaid rules add barriers for enrollees in disaster areas&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;After Hurricane Lowell hit the island of Kaua&amp;#x2bb;i, hundreds of people lost their jobs, and Medicaid applications went up 50%. But with new Medicaid work requirements, many enrollees &lt;a href=&#34;https://www.secondopinion.media/r/7f6efeb6?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;might not be able to receive benefits&lt;/u&gt;&lt;/a&gt;, especially since the unemployment lingers long after the calamity struck, and past a window during which work requirements are suspended. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;Medicare for All is trending again, but the sticker shock is real&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;The midterm&amp;#x2019;s blue wave carried along an old favorite of progressive policymakers: Medicare for All. But arguments in favor of single payer insurance have to deal with its shocking cost: an estimated &amp;#x24;4.7 trillion per year. Guess what is &lt;a href=&#34;https://www.secondopinion.media/r/d5ff9834?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;even more expensive&lt;/u&gt;&lt;/a&gt;? Paying for American health care as it is. The total spending in health care was &amp;#x24;5.2 trillion in 2024, and the expectation is that in this decade it would surpass &amp;#x24;70 trillion. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;CVS planned breakup hasn&amp;#x2019;t quieted the critics&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;The company announced &lt;a href=&#34;https://www.secondopinion.media/r/0af5bc1f?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;plans to break itself&lt;/u&gt;&lt;/a&gt; up with the hopes it would reduce the pressure from lawmakers that said the company was so big it was in violation of antitrust rules. But critics are not convinced the breakup will change the fact CVS enjoys a disproportionate advantage when it comes to prescription drugs.&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 23px; line-height: 1.3; font-weight: 700; color: #24232A; margin: 27px 0 4px;&#34;&gt;The fix?&lt;/h3&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;A couple of months ago, &lt;em&gt;The Wall Street Journal&lt;/em&gt; &lt;a href=&#34;https://www.secondopinion.media/r/e3c3dd38?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;asked its readers&lt;/u&gt;&lt;/a&gt; whether patient portals are a blessing or a curse. The answer: they&amp;#x2019;re both. This week, the paper published a follow-up that addresses some of the trickiest issues with patient portals, suggesting &lt;a href=&#34;https://www.secondopinion.media/r/41b7dc4c?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;ways to fix them&lt;/u&gt;&lt;/a&gt;. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 600px; margin: 30px auto; border-collapse: collapse; border: 1px solid #EF533E;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 22px 24px;&#34; valign=&#34;top&#34;&gt;&lt;p style=&#34;margin: 0; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.7; color: #15212A;&#34;&gt;We&amp;#x2019;re launching a new advice column for Second Opinion readers. What questions are you dying to ask the Second Opinion community, high-level executives, or another founder? &lt;a href=&#34;https://www.secondopinion.media/r/6f62ada8?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;You can send your questions here&lt;/a&gt;.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; role=&#34;presentation&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34; width=&#34;100%&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;Four Questions with Laura Walmsley&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 24px 0 28px; background: #FFFFFF; border: 1px solid #DFDEE2;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; color: #15212A; padding: 22px; text-align: left; font-size: 0;&#34; align=&#34;left&#34; valign=&#34;top&#34;&gt;&lt;div style=&#34;display:inline-block;vertical-align:middle;width:100%;max-width:200px;padding:0 20px 0 0;box-sizing:border-box;&#34;&gt;&lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/2026/11/laura-walmsley-1.jpg&#34; alt=&#34;Laura Walmsley&#34; width=&#34;180&#34; height=&#34;180&#34; style=&#34;-ms-interpolation-mode: bicubic; display: block; width: 180px; max-width: 100%; height: auto; border: 0; border-radius: 3px; margin: 0;&#34;&gt;&lt;/div&gt;&lt;div style=&#34;display:inline-block;vertical-align:middle;width:100%;max-width:390px;padding:16px 0;&#34;&gt;&lt;p style=&#34;font-family: Arial,Helvetica,sans-serif; font-size: 12px; line-height: 1.4; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 9px; color: #15212A;&#34;&gt;Meet the guest&lt;/p&gt;&lt;h3 style=&#34;margin-top: 0; text-rendering: optimizeLegibility; font-family: Georgia,serif; font-size: 27px; line-height: 1.2; font-weight: 400; color: #24232A; margin: 0 0 8px;&#34;&gt;Laura Walmsley&lt;/h3&gt;&lt;p style=&#34;font-family: Arial,Helvetica,sans-serif; font-size: 16px; line-height: 1.5; margin: 0; color: #15212A;&#34;&gt;Chief commercial officer&lt;br&gt;&lt;strong style=&#34;font-weight: 600;&#34;&gt;Virta Health&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;p style=&#34;margin: 0 0 18px; font-family: Arial,Helvetica,sans-serif; font-size: 14px; line-height: 1.6; font-style: italic; color: #15212A;&#34;&gt;Virta Health sponsored this Four Questions interview. Second Opinion wrote the questions. Laura Walmsley supplied the answers.&lt;/p&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Virta Health&amp;#x2019;s chief commercial officer discusses what employers can offer when GLP-1 coverage gets too expensive, and what happens to patients&amp;#x2019; care when they stop taking the medication.&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;p style=&#34;line-height: 1.6; margin: 32px 0 12px; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;1. Employers are increasingly declining to cover GLP-1s, particularly for people who don&amp;#x2019;t have diabetes. What&amp;#x2019;s your take on that trend? Will we see it continue as costs continue to spike? And any advice for purchasers that are struggling to afford these medicines, but face massive pressure to do so?&lt;/strong&gt;&lt;/p&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Laura Walmsley: &lt;/strong&gt;We all know employers are under intense pressure balancing employee interests, health management, and overall spend. Employees show high interest in having GLP-1 coverage, but for an increasing number of employers the cost is simply unsustainable.  &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;Our work at Virta, along with other care providers in this space, has found that for many, the best health outcomes are generated through a combination of nutrition therapy and GLP-1s together. To that end, we would like to see these medications more broadly available. But, we also deeply empathize with payors who simply can&amp;#x2019;t afford the growing bill.  &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;That&amp;#x2019;s why real care + self-pay options will be the next trend. Payors have to make hard choices. Plans must support real cardiometabolic care in the form of nutrition and lifestyle programs, but must also provide access to employee self-pay options for GLP-1s. They must provide strong health outcomes, manage overall spend, and still meet employee demand. Employers have an opportunity to provide real care to employees with programs like Virta&amp;#x2019;s which not only provide health improvements comparable to GLP-1 results, but access to these popular tools as well.  &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;p style=&#34;line-height: 1.6; margin: 32px 0 12px; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;2. Metabolic health has rapidly become one of the largest segments in the virtual care delivery market. How do you define it? And where do you see Virta fitting in?&lt;/strong&gt;&lt;/p&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Laura Walmsley: &lt;/strong&gt;At its simplest, metabolic health is the body&amp;#x2019;s ability to convert food into energy. When that regulation breaks down, it can contribute to chronic conditions, including type 2 diabetes, obesity, fatty liver disease, kidney disease, cardiovascular disease, and inflammation.  Metabolic disease, taken in its totality, is the health crisis of our generation. Over 90% of the US population is metabolically unhealthy, and more than &amp;#x24;4 trillion of our annual healthcare spending is driven by chronic disease.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;While weight loss is a meaningful outcome of treating metabolic disease, full metabolic health goes well beyond pounds lost. Virta provides clinician-led care that combines individualized nutrition, medication management when clinically appropriate, and ongoing support for adults with type 2 diabetes and obesity. That model can support members who use GLP-1s, those who want to pursue a non-prescription approach, and those who are considering deprescribing with guidance from their clinician.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;That said, recent peer-reviewed, published research, shows Virta&amp;#x2019;s nutrition-focused therapy was associated with &lt;a href=&#34;https://www.secondopinion.media/r/6e2f5865?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;56% reduced risk of heart attack, stroke or death&lt;/u&gt;&lt;/a&gt;, &lt;a href=&#34;https://www.secondopinion.media/r/4353cdb8?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;36% lower risk of a new chronic kidney disease diagnosis and a 62% lower risk of stage 4 disease&lt;/u&gt;&lt;/a&gt;, and &lt;a href=&#34;https://www.secondopinion.media/r/4e2393ae?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;45% to 75% lower rates of serious liver disease and complications&lt;/u&gt;&lt;/a&gt; when compared with matched patients receiving usual care, indicating significant metabolic health improvements, without GLP-1s, and beyond type 2 diabetes and weight loss. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;p style=&#34;line-height: 1.6; margin: 32px 0 12px; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;3. We&amp;#x2019;re not talking enough about how patients can wean off of GLP-1s and continue to stay metabolically healthy. Many patients immediately regain the weight. What are you seeing work for patients and why?&lt;/strong&gt;&lt;/p&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Laura Walmsley: &lt;/strong&gt;Virta&amp;#x2019;s data shows clearly that when patients are supported with the right nutrition and lifestyle care, people can come off GLP-1s and maintain most, if not all, of their weight loss. We have many members who stop a GLP-1 and still continue to lose weight using The Virta Method - our personalized nutrition approach. How are we getting these outcomes? Individualized nutrition therapy, continuous clinical oversight, AI-powered biomarker monitoring, and ongoing coaching that helps patients truly heal their metabolism and maintain their progress. Virta&amp;#39;s &lt;a href=&#34;https://www.secondopinion.media/r/09a99435?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;2026 Reversal Report&lt;/u&gt;&lt;/a&gt; shows that nutrition-centered, metabolic care can improve outcomes for people using GLP-1s. Members using The Virta Method alongside GLP-1 treatment achieved substantially stronger weight-loss outcomes when matched against a comparison group receiving standard GLP-1 care alone.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;For us it&amp;#x2019;s important to note that the decision to discontinue a GLP-1 should be an individual decision, made by the patient and clinician together. There is no one-size-fits-all timeline, and stopping medication should not mean stopping care. But, patients should also know that for many, a drug-free, healthy future is very possible.&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;p style=&#34;line-height: 1.6; margin: 32px 0 12px; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;4. Some patients do want to enroll in lifestyle programs that help them eat better and exercise more. Others want the medication because they&amp;#x2019;ve tried in the past and it hasn&amp;#x2019;t worked. How do you encourage patients to try out changes to their lifestyle without making them feel they&amp;#x2019;re being &amp;#x201c;policed&amp;#x201d; around access to the medications?&lt;/strong&gt;&lt;/p&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Laura Walmsley: &lt;/strong&gt;Our approach to get more people to embrace nutrition is simple - we help members achieve their goals faster, so their successes motivate them to maintain their new lifestyle habits. To be clear, this doesn&amp;#x2019;t happen through old-school diets or calorie restriction. It happens by tailoring the right nutrition for each individual&amp;#x2019;s body, using personal biomarker feedback, to help members reach rapid and sustainable results. When people start to see change, they want to do more.  &lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;We believe that nutrition should be central to any care plan, whether or not GLP-1s are used. Not only does it amplify medication effects, understanding how food affects your body helps members establish habits for lasting health and sustained weight loss. The goal should always be to ensure that people have an effective path forward whether they continue a GLP-1, stop because it is not working or tolerable, or prefer a non-prescription approach from the outset.&lt;/p&gt;&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;While GLP-1s can be highly effective, they may not be for everyone. Some do not achieve a meaningful response, some cannot tolerate the side effects, and others simply want a non-prescription approach to weight loss and metabolic health. Despite feeling like everyone wants a GLP-1, &lt;a href=&#34;https://www.secondopinion.media/r/66294b1c?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;u&gt;61% of Americans&lt;/u&gt;&lt;/a&gt; say they would still prefer to change their behavior rather than take a prescription medication for weight loss. &lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;Executive interviews&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+&lt;p style=&#34;margin: 0 0 1.5em 0; line-height: 1.6; color: #15212A;&#34;&gt;We&amp;#x2019;re sharing two more interviews from our series of conversations with healthcare leaders at the Second Opinion Summit. This week, Christina Farr talks with Stifel venture banker Sam Subilia, and Stephanie Davis sits down with Fernando Correia, who leads clinical and regulatory affairs at Sword Health.&lt;/p&gt;
+&lt;!--kg-card-begin: html--&gt;
+&lt;style&gt;
+@media only screen and (max-width:520px) {
+  table.so-interview .so-photo {
+    display: block!important;
+    float: left!important;
+    box-sizing: border-box!important;
+    width: 34%!important;
+    padding: 0 14px 4px 0!important;
+  }
+
+  table.so-interview .so-copy {
+    display: block!important;
+    width: 100%!important;
+  }
+
+  table.so-interview .so-row {
+    display: block!important;
+  }
+
+  table.so-interview .so-watch {
+    clear: both;
+  }
+}
+&lt;/style&gt;&lt;h3 class=&#34;so-interview-title&#34; style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 26px; display: block; clear: both; text-align: left; font: 700 21px/25px Georgia,serif; color: #24232A; margin: 22px 0 10px;&#34;&gt;Your healthcare startup is worth &amp;#x24;1 billion. Who can buy it?&lt;/h3&gt;&lt;table cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;so-interview&#34; role=&#34;presentation&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 0 0 20px;&#34; width=&#34;100%&#34;&gt;&lt;tbody&gt;&lt;tr class=&#34;so-row&#34;&gt;&lt;td class=&#34;so-photo&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; color: #15212A; width: 34%; vertical-align: top; padding: 0 18px 0 0; border: 0;&#34; width=&#34;34%&#34; valign=&#34;top&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/26726309?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;img alt=&#34;Sam Subilia at the Second Opinion Summit&#34; src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/2026/11/sam-subilia-summit-interview.jpg&#34; style=&#34;-ms-interpolation-mode: bicubic; display: block; width: 100%; max-width: 220px; height: auto; border: 0; border-radius: 3px; margin: 0;&#34; width=&#34;220&#34; height=&#34;auto&#34;&gt;&lt;/a&gt;&lt;/td&gt;&lt;td class=&#34;so-copy&#34; style=&#34;font-size: 18px; vertical-align: top; padding: 0; font-family: Arial,Helvetica,sans-serif; color: #46414B; border: 0;&#34; valign=&#34;top&#34;&gt;&lt;p style=&#34;line-height: 1.6; font: 16px/23px Arial,Helvetica,sans-serif; margin: 0 0 8px; color: #15212A;&#34;&gt;Back in October, I asked Stifel venture banker Sam Subilia whether health AI was in a bubble. He said if I&amp;#x2019;d asked him the night before, he would have said yes. The healthcare deals he&amp;#x2019;d been seeing gave him pause. Investors seemed pickier than they&amp;#x2019;d been in 2021. Watching AI stocks swing around this month, I keep coming back to where Sam and I landed: if you raise money at a &amp;#x24;1 billion valuation and your investors are counting on a &amp;#x24;2 billion or &amp;#x24;3 billion sale, where is your exit liquidity coming from?&lt;/p&gt;&lt;p class=&#34;so-watch&#34; style=&#34;line-height: 1.6; font: 700 14px/1.5 Arial,Helvetica,sans-serif; margin: 0; color: #15212A;&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/d40ba024?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;Watch Sam Subilia &amp;#xb7; 10 min&lt;/a&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;style&gt;
+@media only screen and (max-width:520px) {
+  table.so-interview .so-photo {
+    display: block!important;
+    float: left!important;
+    box-sizing: border-box!important;
+    width: 34%!important;
+    padding: 0 14px 4px 0!important;
+  }
+
+  table.so-interview .so-copy {
+    display: block!important;
+    width: 100%!important;
+  }
+
+  table.so-interview .so-row {
+    display: block!important;
+  }
+
+  table.so-interview .so-watch {
+    clear: both;
+  }
+}
+&lt;/style&gt;&lt;h3 class=&#34;so-interview-title&#34; style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 26px; display: block; clear: both; text-align: left; font: 700 21px/25px Georgia,serif; color: #24232A; margin: 22px 0 10px;&#34;&gt;How do you build clinically rigorous care across multiple conditions?&lt;/h3&gt;&lt;table cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;so-interview&#34; role=&#34;presentation&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 0 0 20px;&#34; width=&#34;100%&#34;&gt;&lt;tbody&gt;&lt;tr class=&#34;so-row&#34;&gt;&lt;td class=&#34;so-photo&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; color: #15212A; width: 34%; vertical-align: top; padding: 0 18px 0 0; border: 0;&#34; width=&#34;34%&#34; valign=&#34;top&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/b63f81ea?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;img alt=&#34;Fernando Correia at the Second Opinion Summit&#34; src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/2026/11/fernando-correia-summit-interview.jpg&#34; style=&#34;-ms-interpolation-mode: bicubic; display: block; width: 100%; max-width: 220px; height: auto; border: 0; border-radius: 3px; margin: 0;&#34; width=&#34;220&#34; height=&#34;auto&#34;&gt;&lt;/a&gt;&lt;/td&gt;&lt;td class=&#34;so-copy&#34; style=&#34;font-size: 18px; vertical-align: top; padding: 0; font-family: Arial,Helvetica,sans-serif; color: #46414B; border: 0;&#34; valign=&#34;top&#34;&gt;&lt;p style=&#34;line-height: 1.6; font: 16px/23px Arial,Helvetica,sans-serif; margin: 0 0 8px; color: #15212A;&#34;&gt;Sword is betting that clinicians can reach more patients when they help design care that can be delivered without them in the room. Fernando Correia, a founding team member who leads clinical and regulatory affairs at Sword, tells Stephanie Davis how the company applies that idea across musculoskeletal care, women&amp;#x2019;s health and cardiometabolic care. You&amp;#x2019;ll hear what Correia thinks Sword will carry from one field to the next, and what it needs to do differently as it brings AI into mental health through Headspace.&lt;/p&gt;&lt;p class=&#34;so-watch&#34; style=&#34;line-height: 1.6; font: 700 14px/1.5 Arial,Helvetica,sans-serif; margin: 0; color: #15212A;&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/d1528f6f?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;Watch Fernando Correia &amp;#xb7; 12 min&lt;/a&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;Stock Moves and Hot Deals&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; background: #F7F4EF; margin: 0 0 18px;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 6px 20px 4px;&#34; valign=&#34;top&#34;&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Radiology Partners&lt;/strong&gt; acquired &lt;strong style=&#34;font-weight: 700;&#34;&gt;Everlight Radiology&lt;/strong&gt; for an undisclosed amount. The aim is to expand the company&amp;#x2019;s &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/7dfad181?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;international teleradiology business&lt;/a&gt; alongside its US presence.&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Tagomics&lt;/strong&gt;, a blood-based platform that monitors drug-related organ damage and performs cancer diagnostics, closed a &lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#xa3;10million&lt;/strong&gt; (about &lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#x24;13 million&lt;/strong&gt;) &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/c38eec58?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;seed extension&lt;/a&gt; co-led by We Venture Capital and Calculus Capital.&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;WearOptimo&lt;/strong&gt;, an AI-native physiological intelligence company, raised &lt;strong style=&#34;font-weight: 700;&#34;&gt;A&amp;#x24;7.75 million&lt;/strong&gt; (&lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#x24;5.15 million&lt;/strong&gt;) to develop &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/34f617ea?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;wearable sensors&lt;/a&gt; for continuous health monitoring.&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Apricity&lt;/strong&gt; closed a &lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#x24;16.1 million&lt;/strong&gt; Series A round to build a robotic ultrasound assistant. The round was &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/bd60121f?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;led by JumpStart Ventures.&lt;/a&gt;&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;IQVIA&lt;/strong&gt;, a leading clinical research service provider, acquired &lt;strong style=&#34;font-weight: 700;&#34;&gt;Quotient Sciences&lt;/strong&gt;, a pioneer in translational pharmaceutics &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/a95ab27d?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;from funds advised by Permira&lt;/a&gt;.&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Laronix&lt;/strong&gt;, an Australian &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/7aebc57e?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;voice-restoration company&lt;/a&gt;, raised &lt;strong style=&#34;font-weight: 700;&#34;&gt;A&amp;#x24;5 million &lt;/strong&gt;(&lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#x24;3.13 million&lt;/strong&gt;)&lt;strong style=&#34;font-weight: 700;&#34;&gt; &lt;/strong&gt;in a pre-Series A to expand its AI voice technology in the U.S. and Europe.&lt;/p&gt;&lt;p style=&#34;margin: 0; padding: 14px 0; border-top: 1px solid #DEDAD3; font-family: Arial,Helvetica,sans-serif; font-size: 17px; line-height: 1.65; color: #15212A;&#34;&gt;&lt;strong style=&#34;font-weight: 700;&#34;&gt;Dandelion Health, &lt;/strong&gt;an AI platform for life science companies,&lt;strong style=&#34;font-weight: 700;&#34;&gt; &lt;/strong&gt;secured &lt;strong style=&#34;font-weight: 700;&#34;&gt;&amp;#x24;18 million&lt;/strong&gt; in series A funding, according to a &lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/877d010c?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;recent Form D&lt;/a&gt;.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; border-collapse: collapse; margin: 30px 0 14px;&#34;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; border-top: 2px solid #EF533E; padding: 7px 0 0;&#34; valign=&#34;top&#34;&gt;&lt;h2 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 32px; margin: 0; font: 700 13px/1.4 Arial,Helvetica,sans-serif; letter-spacing: 1.8px; text-transform: uppercase; color: #BC422F;&#34;&gt;Watch &amp;amp; listen&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; width=&#34;100%&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 600px; border-collapse: collapse; margin: 0 auto 24px;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 0; border: 0;&#34; valign=&#34;top&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/f5260d92?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; text-decoration: underline;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w1200/2026/11/office_hours_dec3.png&#34; alt=&#34;Office Hours with Christina Farr and Ruth Reader, December 3, 3&amp;#x2013;4 p.m. ET / noon&amp;#x2013;1 p.m. PT&#34; width=&#34;600&#34; style=&#34;-ms-interpolation-mode: bicubic; border-radius: 6px; width: 100%; max-width: 600px; height: auto; display: block; border: 0; margin: 0;&#34; height=&#34;auto&#34;&gt;&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 16px 0 2px; border: 0;&#34; valign=&#34;top&#34;&gt;&lt;h3 style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.11; font-weight: 700; text-rendering: optimizeLegibility; font-size: 26px; margin: 0 0 8px; color: #24232A; font: 700 23px/1.25 Georgia,serif;&#34;&gt;Bring your questions to Office Hours&lt;/h3&gt;&lt;p style=&#34;line-height: 1.6; margin: 0 0 12px; font: 16px/1.55 Arial,Helvetica,sans-serif; color: #15212A;&#34;&gt;What would convince you that a health chatbot is safe to use? That&amp;#x2019;s one question Ruth&amp;#x2019;s reporting raised this week. Join Christina Farr and Ruth Reader live to ask about a story we covered, tell us what we missed, or bring a question from your own work in healthcare. Office Hours is open to Second Opinion Premium members.&lt;/p&gt;&lt;p style=&#34;line-height: 1.6; margin: 0; font: 700 16px/1.5 Arial,Helvetica,sans-serif; color: #15212A;&#34;&gt;&lt;a style=&#34;overflow-wrap: anywhere; color: #C74431; text-decoration: underline;&#34; href=&#34;https://www.secondopinion.media/r/748b3c2d?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; target=&#34;_blank&#34;&gt;Register for Office Hours &amp;#x2192;&lt;/a&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+&lt;!--kg-card-begin: html--&gt;
+&lt;table role=&#34;presentation&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; border=&#34;0&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 600px; margin: 40px auto 24px;&#34;&gt;&lt;tr&gt;&lt;td align=&#34;center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;&lt;a href=&#34;https://www.secondopinion.media/r/7760c9f9?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; color: #F2513B; display: block; text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/2026/05/partnership_callout-2.png&#34; alt=&#34;Want to reach the Second Opinion audience? Partner with us to reach the founders, operators, investors, and policymakers shaping the future of healthcare. Get in touch.&#34; width=&#34;600&#34; style=&#34;-ms-interpolation-mode: bicubic; display: block; width: 100%; max-width: 600px; height: auto; border: 0; border-radius: 12px;&#34; height=&#34;auto&#34;&gt;&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!--kg-card-end: html--&gt;
+
+                                                &lt;!-- POST CONTENT END --&gt;
+
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+
+                            &lt;!-- END MAIN CONTENT AREA --&gt;
+
+
+                                &lt;tr&gt;
+                                    &lt;td class=&#34;latest-posts-container&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 24px 0; border-bottom: 1px solid #e0e7eb;&#34; valign=&#34;top&#34;&gt;
+                                        &lt;h3 class=&#34;latest-posts-header&#34; style=&#34;margin-top: 0; line-height: 1.11; text-rendering: optimizeLegibility; margin: 0; padding: 8px 0 8px; color: #15212A; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; text-transform: uppercase;&#34;&gt;Keep reading&lt;/h3&gt;
+                                            &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                &lt;tr&gt;
+                                                    &lt;td class=&#34;latest-post&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 16px 0; max-width: 600px;&#34; valign=&#34;top&#34;&gt;
+                                                        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                            &lt;tr&gt;
+                                                                &lt;td valign=&#34;top&#34; align=&#34;left&#34; class=&#34;latest-post-title&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding-right: 12px;&#34;&gt;
+                                                                    &lt;h4 class style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; text-rendering: optimizeLegibility; line-height: 1.2; margin: 0; padding: 2px 0 4px; font-size: 18px; font-weight: 700; color: #15212A;&#34;&gt;
+                                                                        &lt;a href=&#34;https://www.secondopinion.media/r/a87bbed5?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212A;&#34; target=&#34;_blank&#34;&gt;If AI was supposed to replace radiologists, why are th&lt;span class=&#34;desktop-only&#34;&gt;ey so in demand?&lt;/span&gt;&lt;span class=&#34;hide-desktop&#34; style=&#34;display: none;&#34;&gt;&amp;#x2026;&lt;/span&gt;&lt;/a&gt;
+                                                                    &lt;/h4&gt;
+                                                                        &lt;p class=&#34;latest-post-excerpt&#34; style=&#34;line-height: 1.6; margin: 0; padding: 0; font-size: 15px; font-weight: 400; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/1c9e210a?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34; target=&#34;_blank&#34;&gt;Despite predictions from prominent AI thinkers, health systems can&amp;#39;t hire enough radiolog&lt;span class=&#34;desktop-only&#34;&gt;ists. &lt;/span&gt;&lt;span class=&#34;hide-desktop&#34; style=&#34;display: none;&#34;&gt;&amp;#x2026;&lt;/span&gt;&lt;/a&gt;
+                                                                        &lt;/p&gt;
+                                                                &lt;/td&gt;
+                                                                        &lt;td width=&#34;100&#34; class=&#34;latest-post-img&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/72bddb48?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; display: block; height: 100px; overflow: hidden; color: inherit; text-decoration: none;&#34; target=&#34;_blank&#34;&gt;
+                                                                                &lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w200h200/2026/11/Robot-Radiologist-Reviewing-Lung-Scans.png&#34; width=&#34;100&#34; height=&#34;100&#34; style=&#34;border: none; -ms-interpolation-mode: bicubic; max-width: 100%; border-radius: 6px; object-fit: cover;&#34;&gt;
+                                                                            &lt;/a&gt;
+                                                                        &lt;/td&gt;
+                                                            &lt;/tr&gt;
+                                                        &lt;/table&gt;
+                                                    &lt;/td&gt;
+                                                &lt;/tr&gt;
+                                            &lt;/table&gt;
+                                            &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                &lt;tr&gt;
+                                                    &lt;td class=&#34;latest-post&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 16px 0; max-width: 600px;&#34; valign=&#34;top&#34;&gt;
+                                                        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                            &lt;tr&gt;
+                                                                &lt;td valign=&#34;top&#34; align=&#34;left&#34; class=&#34;latest-post-title&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding-right: 12px;&#34;&gt;
+                                                                    &lt;h4 class style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; text-rendering: optimizeLegibility; line-height: 1.2; margin: 0; padding: 2px 0 4px; font-size: 18px; font-weight: 700; color: #15212A;&#34;&gt;
+                                                                        &lt;a href=&#34;https://www.secondopinion.media/r/9cf3f160?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212A;&#34; target=&#34;_blank&#34;&gt;Zero to IPO: a fireside with Doximity CEO Jeff Tangney&lt;/a&gt;
+                                                                    &lt;/h4&gt;
+                                                                        &lt;p class=&#34;latest-post-excerpt&#34; style=&#34;line-height: 1.6; margin: 0; padding: 0; font-size: 15px; font-weight: 400; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/6297bf15?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34; target=&#34;_blank&#34;&gt;Join Chrissy Farr and Rebecca Mitchell on November 24 for an intimate, subscriber-only AM&lt;span class=&#34;desktop-only&#34;&gt;A with Doximity CEO Jeff Tangn&lt;/span&gt;&amp;#x2026;&lt;/a&gt;
+                                                                        &lt;/p&gt;
+                                                                &lt;/td&gt;
+                                                                        &lt;td width=&#34;100&#34; class=&#34;latest-post-img&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/4d45bb79?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; display: block; height: 100px; overflow: hidden; color: inherit; text-decoration: none;&#34; target=&#34;_blank&#34;&gt;
+                                                                                &lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w200h200/2026/11/ama_cover-3.png&#34; width=&#34;100&#34; height=&#34;100&#34; style=&#34;border: none; -ms-interpolation-mode: bicubic; max-width: 100%; border-radius: 6px; object-fit: cover;&#34;&gt;
+                                                                            &lt;/a&gt;
+                                                                        &lt;/td&gt;
+                                                            &lt;/tr&gt;
+                                                        &lt;/table&gt;
+                                                    &lt;/td&gt;
+                                                &lt;/tr&gt;
+                                            &lt;/table&gt;
+                                            &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                &lt;tr&gt;
+                                                    &lt;td class=&#34;latest-post&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding: 16px 0; max-width: 600px;&#34; valign=&#34;top&#34;&gt;
+                                                        &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;&#34; width=&#34;100%&#34;&gt;
+                                                            &lt;tr&gt;
+                                                                &lt;td valign=&#34;top&#34; align=&#34;left&#34; class=&#34;latest-post-title&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; padding-right: 12px;&#34;&gt;
+                                                                    &lt;h4 class style=&#34;margin-top: 0; font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; text-rendering: optimizeLegibility; line-height: 1.2; margin: 0; padding: 2px 0 4px; font-size: 18px; font-weight: 700; color: #15212A;&#34;&gt;
+                                                                        &lt;a href=&#34;https://www.secondopinion.media/r/69021955?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212A;&#34; target=&#34;_blank&#34;&gt;HHS&amp;#x2019;s big picture for health AI&lt;/a&gt;
+                                                                    &lt;/h4&gt;
+                                                                        &lt;p class=&#34;latest-post-excerpt&#34; style=&#34;line-height: 1.6; margin: 0; padding: 0; font-size: 15px; font-weight: 400; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/a974f1c0?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; text-decoration: none; color: #15212a; color: rgba(0, 0, 0, 0.6);&#34; target=&#34;_blank&#34;&gt;Plus: Anthropic&amp;#39;s record IPO, Epic opens the door to AI developers, Hims and Noom enter t&lt;span class=&#34;desktop-only&#34;&gt;he peptide market, and Four Qu&lt;/span&gt;&amp;#x2026;&lt;/a&gt;
+                                                                        &lt;/p&gt;
+                                                                &lt;/td&gt;
+                                                                        &lt;td width=&#34;100&#34; class=&#34;latest-post-img&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;
+                                                                            &lt;a href=&#34;https://www.secondopinion.media/r/40b8020b?m=6f4c2a10-d450-4a91-8f63-8170870c3964&#34; style=&#34;overflow-wrap: anywhere; display: block; height: 100px; overflow: hidden; color: inherit; text-decoration: none;&#34; target=&#34;_blank&#34;&gt;
+                                                                                &lt;img src=&#34;https://storage.ghost.io/c/32/92/329223b2-d42a-458e-900a-bdc42bd462a7/content/images/size/w200h200/2026/11/Friendly-Smartphone-Doctor-Hospital-Visit.webp&#34; width=&#34;100&#34; height=&#34;100&#34; style=&#34;border: none; -ms-interpolation-mode: bicubic; max-width: 100%; border-radius: 6px; object-fit: cover;&#34;&gt;
+                                                                            &lt;/a&gt;
+                                                                        &lt;/td&gt;
+                                                            &lt;/tr&gt;
+                                                        &lt;/table&gt;
+                                                    &lt;/td&gt;
+                                                &lt;/tr&gt;
+                                            &lt;/table&gt;
+                                    &lt;/td&gt;
+                                &lt;/tr&gt;
+
+
+                            &lt;tr&gt;
+                                &lt;td class=&#34;wrapper&#34; align=&#34;center&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A; box-sizing: border-box;&#34; valign=&#34;top&#34;&gt;
+                                    &lt;table role=&#34;presentation&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;100%&#34; style=&#34;border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; padding-top: 40px; padding-bottom: 30px;&#34;&gt;
+                                        &lt;tr&gt;
+                                            &lt;td class=&#34;footer&#34; style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; vertical-align: top; color: #15212a; color: rgba(0, 0, 0, 0.6); margin-top: 20px; text-align: center; padding-bottom: 10px; padding-top: 10px; padding-left: 30px; padding-right: 30px; line-height: 1.5; font-size: 13px;&#34; valign=&#34;top&#34; align=&#34;center&#34;&gt;Second Opinion Media &amp;#xa9; 2026 &amp;#x2013; &lt;a href=&#34;https://www.secondopinion.media/unsubscribe/?uuid=6f4c2a10-d450-4a91-8f63-8170870c3964&amp;key=49560f1efdb621723ff7721ff5c941f05eb899405506f85fdb1acc0dde1072d8&amp;newsletter=d2dd5dd6-6cf6-49c7-beb0-a83ff1791429&#34; style=&#34;overflow-wrap: anywhere; color: #15212a; color: rgba(0, 0, 0, 0.6); text-decoration: underline; font-size: 13px;&#34; target=&#34;_blank&#34;&gt;Unsubscribe&lt;/a&gt;&lt;/td&gt;
+                                        &lt;/tr&gt;
+
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+&lt;/table&gt;
+                        &lt;!-- END CENTERED WHITE CONTAINER --&gt;
+                    &lt;/div&gt;
+                &lt;/td&gt;
+                &lt;td style=&#34;font-family: -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 18px; vertical-align: top; color: #15212A;&#34; valign=&#34;top&#34;&gt;&amp;#xa0;&lt;/td&gt;
+            &lt;/tr&gt;
+
+            &lt;!--[if mso]&gt;
+                            &lt;/table&gt;
+                        &lt;/center&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;![endif]--&gt;
+        &lt;/table&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+" sandbox="allow-same-origin" onload="this.style.height = this.contentDocument.body.scrollHeight + 'px'"></iframe>
+        </div>
+        
+    </article>
+    
+    <article class="newsletter-card">
+        <div class="card-header">
+            <span class="source-badge">Becker's Hospital Review</span>
+            <span class="card-date">07:14</span>
+        </div>
+        <div class="card-subject"><a href="https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ2Loey%5EqC6cgcPRfV7fO%7COd" target="_blank">What 41 hospital jobs pay | Cuban's No. 1 tip for better payer contracts | 5 specialties least replaceable by AI + 2 at risk | 6 new med schools | 42 big systems grow bigger</a></div>
+        <div class="card-summary"><h2>Becker's Hospital Review 핵심 요약 (2026-11-29)</h2>
+<ul>
+<li>
+<p><strong>AI 대체 위험 양극화</strong>: 의사 전문과목별 AI 대체 가능성이 뚜렷이 갈리고 있으며, 2개 전문과목은 고위험군으로 분류됨. AI 의료 솔루션 투자 시 세부 적용 영역 선별이 중요한 시점.</p>
+</li>
+<li>
+<p><strong>헬스시스템 재무 악화</strong>: FY26 기준 25개 시스템의 마진이 최고 10.7%에서 최저 -3.8%까지 광범위하게 분포. 17건의 헬스케어 파산이 2026년에 발생하며 재무 압박이 가시화됨.</p>
+</li>
+<li>
+<p><strong>대형 헬스시스템 추가 통합</strong>: 42개 대형 헬스시스템이 규모를 확장 중으로, M&amp;A 및 파트너십 중심의 시장 재편 가속화. Bon Secours Mercy Health는 리더십 구조 개편을 통해 2개 주 운영 효율화 성과 달성.</p>
+</li>
+<li>
+<p><strong>GLP-1 소아 적용 확대</strong>: GLP-1 계열 약물의 소아 사용 관련 5가지 주요 고려사항이 부각되며, 비만·대사질환 소아 치료 시장으로의 적응증 확장 가능성 주목.</p>
+</li>
+<li>
+<p><strong>의대 신설 및 의사 공급 확대</strong>: 2027년 개교 예정인 의과대학 6곳이 확정되어 중장기적으로 의사 인력 공급 확대 예고. 단기적으로는 임상 인력난 지속으로 의료 인력 플랫폼·자동화 솔루션 수요 유지 전망.</p>
+</li>
+</ul></div>
+
+        
+        <button class="toggle-original" onclick="toggleOriginal(this)">원문 보기</button>
+        <div class="original-frame">
+            <iframe srcdoc="&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Transitional //EN&#34; &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&#34;&gt;
+&lt;html&gt;
+&lt;head&gt;
+	&lt;title&gt;&lt;/title&gt;
+	&lt;style type=&#34;text/css&#34;&gt;.rightsection a {text-decoration: none; font-weight: bold; font-size: 16px;}.promotionheader{text-align: center; color: #003974; font-size: 12px; font-family: Helvetica, Arial, Geneva, sans-serif;}.promotionheader a{text-decoration: underline; font-weight: bold; font-size: 16px; color: #a80000;}
+	&lt;/style&gt;
+&lt;/head&gt;
+&lt;body bgcolor=&#34;#fafafa;&#34; style=&#34;font-family: Helvetica, Arial, Geneva, sans-serif;color:#292929;background-color:#fafafa;&#34;&gt;
+&lt;p&gt;&lt;span style=&#34;display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden&#34;&gt;Plus: 17 healthcare bankruptcies in &#39;26&lt;/span&gt;&lt;/p&gt;
+
+&lt;div align=&#34;center&#34;&gt;&lt;!--X-250ok-CID:bhrn46355--&gt;
+&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;margin:0px 0px 0px 0px&#34; width=&#34;100%&#34;&gt;
+	&lt;tbody&gt;
+		&lt;tr&gt;
+			&lt;td align=&#34;center&#34; style=&#34;padding:14px 14px 14px 14px;&#34; valign=&#34;top&#34; width=&#34;100%&#34;&gt;
+			&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;margin:0px 0px 0px 0px;width:600px&#34; width=&#34;1&#34;&gt;
+				&lt;tbody&gt;
+					&lt;tr&gt;
+						&lt;td align=&#34;center&#34; style=&#34;border: 1px solid #e6e6e6;&#34; valign=&#34;top&#34;&gt;
+						&lt;table bgcolor=&#34;#ffffff&#34; border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;background-color: #ffffff&#34; width=&#34;100%&#34;&gt;
+							&lt;tbody&gt;
+								&lt;tr&gt;
+									&lt;td align=&#34;center&#34; style=&#34;padding:0px 0px 0px 0px&#34; valign=&#34;top&#34; width=&#34;100%&#34;&gt;
+									&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;display:table&#34; width=&#34;100%&#34;&gt;
+										&lt;tbody&gt;
+											&lt;tr&gt;
+												&lt;td style=&#34;padding:0px;&#34; valign=&#34;top&#34;&gt;
+												&lt;div align=&#34;right&#34; style=&#34;text-align: right;margin-right: 20px;&#34;&gt;&lt;span style=&#34;font-size:14px;font-weight:bold;font-family: Helvetica, Arial, Geneva, sans-serif;color:#292929;line-height:28px;&#34;&gt;November 29, 2026&lt;/span&gt;&lt;/div&gt;
+												&lt;/td&gt;
+											&lt;/tr&gt;
+											&lt;tr&gt;
+												&lt;td style=&#34;padding:7px 8px 7px 8px;&#34; valign=&#34;top&#34;&gt;
+												&lt;div&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ2qoey%5EqC6cgcPRfV7fO%7COd&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/hospital-review-e-newsletter-logo.png&#34; style=&#34;border-width: 0px; border-style: solid; margin: 5px; width: 700px;&#34; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&amp;nbsp;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ26oey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/2311627_EnewsletterHouseDisplayAdsClinicalWhitepapersWebinars_02_072424.png&#34; style=&#34;width: 728px; height: 90px;&#34; /&gt;&lt;/a&gt;&lt;!--DPM: ln=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/2311627_EnewsletterHouseDisplayAdsClinicalWhitepapersWebinars_02_072424.png&#34; lc=&#34;House Ad&#34; lcv=&#34;Clinical Whitepapers LB 2&#34; lkw=&#34;lb1&#34; --&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;1. 5 physician specialties least replaceable by AI &amp;mdash; and 2 most exposed &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ2Loey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;2. 41 hospital jobs ranked by pay &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ3aoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;3. AI vendors should earn their renewals. Learn how to set milestones they must hit in this webinar with Ardent Health&amp;#39;s virtual health VP. Sign up with &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ3qoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;one click&lt;/a&gt;&lt;!--DPM: ln=&#34;AI vendors should earn their renewals. Learn how to set milestones they must hit in this webinar with Ardent Health&#39;s virtual health VP. Sign up with &lt;link&gt;one click&lt;/link&gt;.&#34; lc=&#34;House Ad&#34; lcv=&#34;Ambience_Webinar_12.3.2026&#34; lkw=&#34;ta1&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;4. &amp;#39;Where are they ripping me off?&amp;#39; Mark Cuban&amp;#39;s blueprint for taking on payers &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ36oey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;5. 42 large health systems growing bigger &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ3Loey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&amp;nbsp;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ4aoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/17th_Annual_Meeting_728x90_10.22.26_B.png&#34; style=&#34;width: 728px; height: 90px;&#34; /&gt;&lt;/a&gt;&lt;!--DPM: ln=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/17th_Annual_Meeting_728x90_10.22.26_B.png&#34; lc=&#34;House Ad&#34; lcv=&#34;Becker&#39;s 17th Annual Meeting LB 2&#34; lkw=&#34;lb2&#34; --&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;6. A vendor&amp;#39;s integration promise can quietly become your IT team&amp;#39;s workload. Learn what to ask before you sign. Register with &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ug%5EcnkmfoxDbbBE%5BaOvQ4qoey%5EqC6mpeK1dGK1tgLGJPLXoPL2lB%7EGNLJlKGHGVXa&#34; target=&#34;_blank&#34;&gt;one click&lt;/a&gt;&lt;!--DPM: ln=&#34;A vendor&#39;s integration promise can quietly become your IT team&#39;s workload. Learn what to ask before you sign. Register with &lt;link&gt;one click&lt;/link&gt;.&#34; lc=&#34;House Ad&#34; lcv=&#34;Vantage_Point_Logistics_Webinar_12.3.2026&#34; lkw=&#34;ta2&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;7. 6 medical schools slated to open in 2027 &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ46oey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;8. 34 hospitals gaining, renewing trauma designations &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ6qoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;9. In 2028, hospitals that overspend on joint replacements may owe Medicare money. Learn how to prepare during this webinar. Register with &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ug%5EcnkmfoxDbbBE%5BaOvQ66oey%5EqC6mpeK1dGK1tgLGJPLXoPL2lB%7EGNLJlKGHGVXa&#34; target=&#34;_blank&#34;&gt;one click&lt;/a&gt;&lt;!--DPM: ln=&#34;In 2028, hospitals that overspend on joint replacements may owe Medicare money. Learn how to prepare during this webinar. Register with &lt;link&gt;one click&lt;/link&gt;.&#34; lc=&#34;House Ad&#34; lcv=&#34;DNV_Webinar_12.4.2026&#34; lkw=&#34;ta9&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;10. GLP-1s and kids: 5 things to know &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ6Loey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&amp;nbsp;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ7aoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/2314151_EnewsletterHouseDisplayAds-ProcessImprovement-Whitepapers&amp;amp;Webinars-02_072624.png&#34; style=&#34;width: 728px; height: 90px;&#34; /&gt;&lt;/a&gt;&lt;!--DPM: ln=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/2314151_EnewsletterHouseDisplayAds-ProcessImprovement-Whitepapers&amp;Webinars-02_072624.png&#34; lc=&#34;House Ad&#34; lcv=&#34;Process Improvement Webinars LB 2&#34; lkw=&#34;lb3&#34; --&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;11. The leaders running health systems don&amp;#39;t wait to see how things shake out. They decide now. At Becker&amp;#39;s 17th Annual Meeting, 3,500+ executives gather in Chicago for 4 days of candid sessions on finance, AI, workforce and growth &amp;mdash; with 900+ speakers sharing what they&amp;#39;re acting on. Join them: register &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ7qoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;here&lt;/a&gt;&lt;!--DPM: ln=&#34;The leaders running health systems don&#39;t wait to see how things shake out. They decide now. At Becker&#39;s 17th Annual Meeting, 3,500+ executives gather in Chicago for 4 days of candid sessions on finance, AI, workforce and growth — with 900+ speakers sharing what they&#39;re acting on. Join them: register here.&#34; lc=&#34;House Ad&#34; lcv=&#34;Becker&#39;s 17th Annual Meeting Text Ad 7&#34; lkw=&#34;ta3&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;12. From 10.7% to -3.8%: 25 systems ranked by FY26 margins &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ76oey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;13.&amp;nbsp;How 7 systems improved their 2026 margins, move by move &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ7Loey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;14. 2 states, 1 task: The gains from Bon Secours Mercy Health&amp;#39;s leadership restructuring&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvR%5ELoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;15. 3 CFOs on the decisions testing &amp;#39;no margin, no mission&amp;#39; &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ8qoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;16. 17 healthcare bankruptcies in 2026 &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ86oey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;Full story&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:18px;font-family:Arial,Geneva,sans-serif;font-weight:bold;text-decoration: underline;&#34;&gt;Becker&amp;#39;s Learning Opportunities&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;17. Temporary coverage can&amp;#39;t absorb rising OR case complexity forever. See the alternative &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ug%5EcnkmfoxDbbBE%5BaOvQ-qoey%5EqC6mpeK1dGK1tgLGJPLXoPL2lB%7EGNLJlKGHGVXa&#34; target=&#34;_blank&#34;&gt;here&lt;/a&gt;&lt;!--DPM: ln=&#34;Temporary coverage can&#39;t absorb rising OR case complexity forever. See the alternative here.&#34; lc=&#34;House Ad&#34; lcv=&#34;SpecialtyCare_WP_November_2026&#34; lkw=&#34;lo1&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;18. Cooper University Health Care raised near-miss reporting more than 50% by turning safety reports into recognition. See how in this &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ug%5EcnkmfoxDbbBE%5BaOvQ-6oey%5EqC6mpeK1dGK1tgLGJPLXoPL2lB%7EGNLJlKGHGVXa&#34; target=&#34;_blank&#34;&gt;webinar&lt;/a&gt;&lt;!--DPM: ln=&#34;Cooper University Health Care raised near-miss reporting more than 50% by turning safety reports into recognition. See how in this &lt;link&gt;webinar&lt;/link&gt;.&#34; lc=&#34;House Ad&#34; lcv=&#34;Firstup_On_Demand_Webinar_November_2026&#34; lkw=&#34;lo2&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;19. Waiting for complete market data costs more every quarter. Learn when you know enough to act in this &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQ-Loey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;webinar&lt;/a&gt;&lt;!--DPM: ln=&#34;Waiting for complete market data costs more every quarter. Learn when you know enough to act in this &lt;link&gt;webinar&lt;/link&gt;.&#34; lc=&#34;House Ad&#34; lcv=&#34;Kythera_Labs_Webinar_12.3.2026&#34; lkw=&#34;lo3&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;font-size:20px;&#34;&gt;&lt;span style=&#34;font-family:Arial,Geneva,sans-serif;&#34;&gt;20. Becker&amp;#39;s upcoming webinars: anesthesia revenue, oncology readiness and internal premium pay. See the sessions &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQAaoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;here&lt;/a&gt;&lt;!--DPM: ln=&#34;Becker&#39;s upcoming webinars: anesthesia revenue, oncology readiness and internal premium pay. See the sessions here.&#34; lc=&#34;House Ad&#34; lcv=&#34;&#34; lkw=&#34;lo4&#34; --&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p style=&#34;text-align:left;&#34;&gt;&amp;nbsp;&lt;/p&gt;
+
+												&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;width:100%;background-color:#f7f3f2;border:1px solid #e6dcda;border-radius:8px;&#34; width=&#34;100%&#34;&gt;
+													&lt;tbody&gt;
+														&lt;tr&gt;
+															&lt;td style=&#34;padding:20px 20px 18px 20px;font-family:Arial,Geneva,sans-serif;text-align:left;&#34;&gt;
+															&lt;p style=&#34;margin:0 0 4px 0;font-size:11px;letter-spacing:1.5px;font-weight:bold;color:#7a1f2b;text-transform:uppercase;&#34;&gt;Your Becker&amp;#39;s profile&lt;/p&gt;
+
+															&lt;p style=&#34;margin:0 0 14px 0;font-size:20px;line-height:1.25;font-weight:bold;color:#1f1f1f;&#34;&gt;Is this still you?&lt;/p&gt;
+
+															&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;width:100%;background-color:#ffffff;border:1px solid #e6dcda;border-radius:6px;margin:0 0 16px 0;&#34; width=&#34;100%&#34;&gt;
+																&lt;tbody&gt;
+																	&lt;tr&gt;
+																		&lt;td style=&#34;padding:12px 14px;font-family:Arial,Geneva,sans-serif;&#34;&gt;
+																		&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34;&gt;
+																			&lt;tbody&gt;
+																				&lt;tr&gt;
+																					&lt;td style=&#34;padding:3px 14px 3px 0;color:#6b6b6b;font-size:13px;white-space:nowrap;vertical-align:top;&#34;&gt;Name&lt;/td&gt;
+																					&lt;td style=&#34;padding:3px 0;font-size:16px;color:#1f1f1f;font-weight:bold;&#34;&gt;Jade Chung&lt;/td&gt;
+																				&lt;/tr&gt;
+																				&lt;tr&gt;
+																					&lt;td style=&#34;padding:3px 14px 3px 0;color:#6b6b6b;font-size:13px;white-space:nowrap;vertical-align:top;&#34;&gt;Title&lt;/td&gt;
+																					&lt;td style=&#34;padding:3px 0;font-size:16px;color:#1f1f1f;&#34;&gt;Principal&lt;/td&gt;
+																				&lt;/tr&gt;
+																				&lt;tr&gt;
+																					&lt;td style=&#34;padding:3px 14px 3px 0;color:#6b6b6b;font-size:13px;white-space:nowrap;vertical-align:top;&#34;&gt;Organization&lt;/td&gt;
+																					&lt;td style=&#34;padding:3px 0;font-size:16px;color:#1f1f1f;&#34;&gt;KV&lt;/td&gt;
+																				&lt;/tr&gt;
+																			&lt;/tbody&gt;
+																		&lt;/table&gt;
+																		&lt;/td&gt;
+																	&lt;/tr&gt;
+																&lt;/tbody&gt;
+															&lt;/table&gt;
+
+															&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;width:100%;&#34; width=&#34;100%&#34;&gt;
+																&lt;tbody&gt;
+																	&lt;tr&gt;
+																		&lt;td align=&#34;center&#34; bgcolor=&#34;#7a1f2b&#34; style=&#34;background-color:#7a1f2b;border-radius:6px;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQAqoey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;display:block;padding:13px 18px;font-family:Arial,Geneva,sans-serif;font-size:16px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:6px;&#34; target=&#34;_blank&#34;&gt;Confirm or update &amp;rarr;&lt;/a&gt;&lt;!--DPM: ln=&#34;Confirm or update&#34; lc=&#34;Profile Card&#34; lcv=&#34;Profile_Card&#34; lkw=&#34;pc_review&#34; --&gt;&lt;/td&gt;
+																	&lt;/tr&gt;
+																&lt;/tbody&gt;
+															&lt;/table&gt;
+
+															&lt;p style=&#34;margin:10px 0 0 0;font-size:13px;line-height:1.5;color:#6b6b6b;text-align:center;&#34;&gt;One tap if it&amp;#39;s right &amp;middot; 20 seconds to fix &amp;middot; &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQA6oey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;color:#7a1f2b;&#34; target=&#34;_blank&#34;&gt;Not you?&lt;/a&gt;&lt;!--DPM: ln=&#34;Not you&#34; lc=&#34;Profile Card&#34; lcv=&#34;Profile_Card&#34; lkw=&#34;pc_split&#34; --&gt;&lt;/p&gt;
+															&lt;/td&gt;
+														&lt;/tr&gt;
+													&lt;/tbody&gt;
+												&lt;/table&gt;
+
+												&lt;p style=&#34;text-align: left;&#34;&gt;&amp;nbsp;&lt;/p&gt;
+
+												&lt;table border=&#34;0&#34; bordercolor=&#34;#FFFFFF&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;width:100%;&#34; table=&#34;&#34; width=&#34;1&#34;&gt;
+													&lt;tbody&gt;
+														&lt;tr&gt;
+															&lt;td align=&#34;center&#34; valign=&#34;top&#34; width=&#34;1%&#34;&gt;
+															&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; class=&#34;rightsection&#34; style=&#34;color:#292929;font-family:Helvetica,Arial,Geneva,sans-serif;font-size:12px;line-height:12px;width:300px;&#34; width=&#34;100%&#34;&gt;
+																&lt;tbody&gt;
+																&lt;/tbody&gt;
+																&lt;tbody&gt;
+																	&lt;tr&gt;
+																		&lt;td align=&#34;center&#34; colspan=&#34;1&#34; rowspan=&#34;1&#34; style=&#34;padding:0 0 0 0;&#34; valign=&#34;top&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQALoey%5EqC6cgcPRfV7fO%7COd&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/annual_meeting_promo_box.png&#34; style=&#34;width: 300px;&#34; /&gt;&lt;/a&gt;&lt;/td&gt;
+																	&lt;/tr&gt;
+																&lt;/tbody&gt;
+															&lt;/table&gt;
+															&lt;/td&gt;
+														&lt;/tr&gt;
+														&lt;tr&gt;
+															&lt;td align=&#34;center&#34; colspan=&#34;1&#34; rowspan=&#34;1&#34; style=&#34;padding:0px 8px 0px 8px;&#34; valign=&#34;top&#34;&gt;&amp;nbsp;&lt;/td&gt;
+														&lt;/tr&gt;
+													&lt;/tbody&gt;
+												&lt;/table&gt;
+												&amp;nbsp;
+
+												&lt;div align=&#34;center&#34; style=&#34;text-align:center;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQBaoey%5EqC6cgcPRfV7fO%7COd&#34; rel=&#34;nofollow, noindex&#34; style=&#34;font-size: 12px;background-color: #003974;color: #ffffff;border: none;padding: 1em;border-radius: 1em;text-decoration: none;color: #ffffff;&#34; target=&#34;_blank&#34;&gt;Was this email forwarded to you? Click Here to Subscribe&lt;/a&gt;&lt;/div&gt;
+
+												&lt;div align=&#34;center&#34; style=&#34;text-align:center&#34;&gt;&amp;nbsp;&lt;/div&gt;
+
+												&lt;div style=&#34;text-align:center&#34;&gt;
+												&lt;p&gt;&lt;a alt=&#34;https://www.beckershospitalreview.com&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQBqoey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34; https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/Hospital_Review_E-newsletter_logo.png&#34; style=&#34;border-width: 0px; border-style: solid; margin: 5px; width: 139px; height: 35px;&#34; /&gt;&lt;/a&gt; &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQB6oey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/Quality_E-newsletter_logo.png&#34; style=&#34;border-width: 0px; border-style: solid; margin: 5px; width: 150px; height: 35px;&#34; /&gt;&lt;/a&gt; &lt;a alt=&#34;https://www.beckersasc.com&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQDqoey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34; https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/ASC_Review_E-newsletter_logo.png&#34; style=&#34;border-width: 0px; border-style: solid; margin: 5px; width: 139px; height: 35px;&#34; /&gt;&lt;/a&gt; &lt;a alt=&#34;https://www.beckersspine.com/&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQD6oey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/Spine_Review_E-newsletter_logo.png&#34; style=&#34;border-width: 0px; border-style: solid; margin: 5px; width: 139px; height: 35px;&#34; /&gt;&lt;/a&gt;&amp;nbsp;&lt;/p&gt;
+												&lt;/div&gt;
+												&lt;/td&gt;
+											&lt;/tr&gt;
+										&lt;/tbody&gt;
+									&lt;/table&gt;
+									&lt;/td&gt;
+								&lt;/tr&gt;
+							&lt;/tbody&gt;
+						&lt;/table&gt;
+
+						&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; style=&#34;width:100%&#34; width=&#34;1&#34;&gt;
+							&lt;tbody&gt;
+								&lt;tr&gt;
+									&lt;td align=&#34;center&#34; style=&#34;padding: 0px;&#34; valign=&#34;top&#34; width=&#34;100%&#34;&gt;
+									&lt;table border=&#34;0&#34; cellpadding=&#34;0&#34; cellspacing=&#34;0&#34; width=&#34;100%&#34;&gt;
+										&lt;tbody&gt;
+											&lt;tr&gt;
+												&lt;td align=&#34;center&#34; style=&#34;padding:7px 8px 7px 8px;font-size:16px; color: #ffffff; background-color: #003974; font-family: Helvetica, Arial, Geneva, sans-serif;line-height:20px;&#34; valign=&#34;top&#34;&gt;
+												&lt;p&gt;&lt;span style=&#34;font-size:14px;&#34;&gt;Contact Us, Feedback, or Questions - Email &lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/uc%5EcnkmfoxDbbBE%5BaOvQDLoey%5EqC%7C&#34; style=&#34;color: #ffffff;&#34;&gt;ldyrda@beckershealthcare.com&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;
+
+												&lt;p&gt;&lt;span style=&#34;font-size:14px;&#34;&gt;&lt;a href=&#34;https://beckers.dragonforms.com/loading.do?omedasite=BCKR_prefsmeter&amp;amp;r=1071J5069734C7F&amp;amp;link_id=2246493&#34; style=&#34;color: #ffffff;&#34;&gt;Manage Preferences&lt;/a&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;span style=&#34;font-size:14px;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/preferences/?loLYvC7ubucuS9ibvmQOZqyauonO73kuA&#34; rel=&#34;nofollow, noindex&#34; style=&#34;color: #ffffff;&#34;&gt;Unsubscribe&lt;/a&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;span style=&#34;font-size:14px;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/deployforward/Forward.jsp?loLYvC7ubucuS9ibvmQOZqyauonO73kuA&#34; rel=&#34;nofollow, noindex&#34; style=&#34;color: #ffffff;&#34;&gt;Forward to a friend&lt;/a&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&#34;font-size:14px;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQE6oey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;color: #ffffff;&#34;&gt;Contact Us&lt;/a&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+												&lt;span style=&#34;font-size:14px;&#34;&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/ue%5EcnkmfoxDbbBE%5BaOvQELoey%5EqC6cgcPRfV7fO%7COd&#34; style=&#34;color: #ffffff;&#34;&gt;Privacy Policy&lt;/a&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;
+
+												&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+
+												&lt;div&gt;&lt;a href=&#34;https://beckershealthcare-news.com/portal/wts/uc%5EcnkmfoxDbbBE%5BaOvQFaoey%5EqC%7C&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt;&lt;img align=&#34;null&#34; alt=&#34;View our profile on LinkedIn&#34; border=&#34;0&#34; height=&#34;32&#34; src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/linkedin.png&#34; title=&#34;View our profile on LinkedIn&#34; width=&#34;32&#34; /&gt; &lt;/a&gt; &lt;a alt=&#34;https://twitter.com/beckershr&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/uc%5EcnkmfoxDbbBE%5BaOvQFqoey%5EqC%7C&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt; &lt;img alt=&#34;Follow us on Twitter&#34; border=&#34;0&#34; height=&#34;32&#34; src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/twitter.png&#34; title=&#34;Follow us on Twitter&#34; width=&#34;32&#34; /&gt; &lt;/a&gt; &lt;a alt=&#34;https://www.facebook.com/BeckersHospitalReview/&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/uc%5EcnkmfoxDbbBE%5BaOvQF6oey%5EqC%7C&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt; &lt;img alt=&#34;Follow us on Facebook&#34; border=&#34;0&#34; height=&#34;32&#34; src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/facebook.png&#34; title=&#34;Follow us on Facebook&#34; width=&#34;32&#34; /&gt;&lt;/a&gt; &lt;a alt=&#34;https://www.youtube.com/@hospitalreview1&#34; href=&#34;https://beckershealthcare-news.com/portal/wts/uc%5EcnkmfoxDbbBE%5BaOvReqoey%5EqC%7C&#34; style=&#34;text-decoration: none;&#34; target=&#34;_blank&#34;&gt; &lt;img alt=&#34;Check out our YouTube Channel&#34; border=&#34;0&#34; height=&#34;32&#34; src=&#34;https://beckershealthcare-news.com/hosted/images/CLIENT_ASCC/ASCCD/youtube.png&#34; title=&#34;Check out our YouTube Channel&#34; width=&#34;32&#34; /&gt;&lt;/a&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;
+
+												&lt;div&gt;
+												&lt;p&gt;&lt;span style=&#34;font-size:12px;&#34;&gt;17 N. State, Suite 1800 |&amp;nbsp;Chicago, IL 60602&lt;/span&gt;&lt;br /&gt;
+												&lt;em style=&#34;font-size: 12px;&#34;&gt;Becker&amp;#39;s Hospital Review&lt;/em&gt;&lt;span style=&#34;font-size: 12px;&#34;&gt;, A Becker&amp;#39;s Healthcare Publication&lt;/span&gt;&lt;/p&gt;
+												&lt;/div&gt;
+												&lt;/td&gt;
+											&lt;/tr&gt;
+										&lt;/tbody&gt;
+									&lt;/table&gt;
+									&lt;/td&gt;
+								&lt;/tr&gt;
+							&lt;/tbody&gt;
+						&lt;/table&gt;
+						&lt;/td&gt;
+					&lt;/tr&gt;
+				&lt;/tbody&gt;
+			&lt;/table&gt;
+			&lt;/td&gt;
+		&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;/div&gt;
+&lt;img height=&#34;1&#34; width=&#34;1&#34; border=&#34;0&#34; src=&#34;https://beckershealthcare-news.com/portal/wts/ue^cnkmfoxDbaTr7rc4a.gif&#34;/&gt;&lt;/body&gt;
+&lt;/html&gt;" sandbox="allow-same-origin" onload="this.style.height = this.contentDocument.body.scrollHeight + 'px'"></iframe>
+        </div>
+        
+    </article>
+    
+
+    <footer>
+        Generated by Newsletter Digest · Claude API (claude-sonnet-4-6)
+    </footer>
+
+    <script>
+        function toggleOriginal(btn) {
+            const frame = btn.nextElementSibling;
+            const isOpen = frame.classList.toggle('open');
+            btn.textContent = isOpen ? '원문 접기' : '원문 보기';
+        }
+    </script>
+</body>
+</html>
